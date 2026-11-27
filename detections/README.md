@@ -17,6 +17,7 @@ Convert to your SIEM with [sigma-cli](https://github.com/SigmaHQ/sigma-cli), for
 | Rule | Detects |
 |---|---|
 | [Loader_VBNET_Adisalix_XOR9_Nov2026](yara/Loader_VBNET_Adisalix_XOR9.yar) | VB.NET decoy loader with a stage-2 PE XORed `0xEB` every 9th byte. Also live on [YARAhub](https://yaraify.abuse.ch/user/52083/) |
+| [PDF_Encrypted_Invoice_Lure_Hidden_Link](yara/PDF_Encrypted_Invoice_Lure_Hidden_Link.yar) | Tiny AES-encrypted one-page PDF whose only content is a link; the password comes in the email body (Spanish CFDI invoice lures). Matched 2/2 lures and 0/36 legitimate PDFs in a 120-day mailbox test |
 
 ## Suricata
 
