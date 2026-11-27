@@ -1,0 +1,178 @@
+{
+ "source": "Christopher Leon — github.com/ChrisssLeonnn/threat-research",
+ "tlp": "CLEAR",
+ "license": "CC0-1.0",
+ "count": 17,
+ "indicators": [
+  {
+   "first_seen": "2026-11-26T23:11:00Z",
+   "type": "email",
+   "value": "asisplaza@rmadmon.com",
+   "role": "spoofed From address (domain owner not involved)",
+   "family": "win.agent_tesla",
+   "category": "virus",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
+   "incident": "manual-rfq"
+  },
+  {
+   "first_seen": "2026-11-26T23:11:00Z",
+   "type": "email",
+   "value": "gm.ssh1@ghi-hotels.net",
+   "role": "compromised mailbox used to send",
+   "family": "win.agent_tesla",
+   "category": "virus",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
+   "incident": "manual-rfq"
+  },
+  {
+   "first_seen": "2026-11-26T23:11:00Z",
+   "type": "email-subject",
+   "value": "RFQ n.º 534236524 (Imágenes de muestra)",
+   "role": "email subject",
+   "family": "win.agent_tesla",
+   "category": "virus",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
+   "incident": "manual-rfq"
+  },
+  {
+   "first_seen": "2026-11-26T23:11:00Z",
+   "type": "ipv4",
+   "value": "189.232.124.16",
+   "role": "SMTP submission client",
+   "family": "win.agent_tesla",
+   "category": "virus",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
+   "incident": "manual-rfq"
+  },
+  {
+   "first_seen": "2026-11-26T23:11:00Z",
+   "type": "md5",
+   "value": "d62e6c721dbddf24a2feec867f42dcab",
+   "role": "stage 1 VB.NET loader (Adisalix.exe)",
+   "family": "win.agent_tesla",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf/",
+   "incident": "manual-rfq"
+  },
+  {
+   "first_seen": "2026-11-26T23:11:00Z",
+   "type": "sha256",
+   "value": "638d09b0c44f5caeb4efad9188c195e343879be4909add8c356544b756ffcc27",
+   "role": "RAR5 attachment disguised as .gz (RFQ lure)",
+   "family": "win.agent_tesla",
+   "category": "virus",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
+   "incident": "manual-rfq"
+  },
+  {
+   "first_seen": "2026-11-26T23:11:00Z",
+   "type": "sha256",
+   "value": "64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf",
+   "role": "stage 1 VB.NET loader (Adisalix.exe)",
+   "family": "win.agent_tesla",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf/",
+   "incident": "manual-rfq"
+  },
+  {
+   "first_seen": "2026-11-26T23:11:00Z",
+   "type": "sha256",
+   "value": "a694fb11cdb6e1c8a10caa0c2a78542478c4602b731c768e3af0579d799ba323",
+   "role": "stage 2 .NET Reactor DLL (Ciaderav.dll)",
+   "family": "win.agent_tesla",
+   "category": "virus",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
+   "incident": "manual-rfq"
+  },
+  {
+   "first_seen": "2026-11-27T19:37:27Z",
+   "type": "email",
+   "value": "phongsathorn.m@msgthailand.com",
+   "role": "compromised mailbox used to send (Kerio 72.zyplus.com)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1/",
+   "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-27T19:37:27Z",
+   "type": "ipv4",
+   "value": "43.229.149.72",
+   "role": "SMTP relay (compromised mail server 72.zyplus.com)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1/",
+   "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-27T19:53:48Z",
+   "type": "email",
+   "value": "ventas@franekernl.com",
+   "role": "reply-to address (attacker contact)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-27T19:53:48Z",
+   "type": "email-subject",
+   "value": "COMPROBANTE DE PAGO_11.27.2026",
+   "role": "email subject",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-27T19:53:48Z",
+   "type": "ipv4",
+   "value": "31.56.54.104",
+   "role": "SMTP client / origin IP",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-27T19:53:48Z",
+   "type": "md5",
+   "value": "350dcdda64b69fed15ef718e7f978302",
+   "role": "malicious attachment (rar)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/1ba6f169a3da4e80369ba75c6adc8a25c152bace7bddf55d2c67cd4d566e36e9/",
+   "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-27T19:53:48Z",
+   "type": "md5",
+   "value": "f3514f263b64221d41f21b5b80eeda5c",
+   "role": "malicious attachment (text)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1/",
+   "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-27T19:53:48Z",
+   "type": "sha256",
+   "value": "1ba6f169a3da4e80369ba75c6adc8a25c152bace7bddf55d2c67cd4d566e36e9",
+   "role": "malicious attachment (rar): Escanear recibo de pago_2026-11-27_095840.pdf.lzh",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/1ba6f169a3da4e80369ba75c6adc8a25c152bace7bddf55d2c67cd4d566e36e9/",
+   "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-27T19:53:48Z",
+   "type": "sha256",
+   "value": "e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1",
+   "role": "malicious attachment (text): Escanear recibo de pago_2026-11-27_095840.pdf.lzh.js",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1/",
+   "incident": "20261127-195348-99dddd95"
+  }
+ ]
+}

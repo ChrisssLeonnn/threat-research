@@ -1,0 +1,522 @@
+{
+ "type": "bundle",
+ "id": "bundle--c96d2f62-9d60-5bf1-8df7-a5c007137e94",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-11-27T00:00:00.000Z",
+   "name": "Christopher Leon",
+   "identity_class": "individual"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0ee1ba66-7f1e-5116-b7f0-bd8000ad95b2",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "email: asisplaza@rmadmon.com",
+   "description": "spoofed From address (domain owner not involved)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'asisplaza@rmadmon.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.agent_tesla"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--009dd170-52d3-5f15-a4b7-9cd0d780f800",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--0ee1ba66-7f1e-5116-b7f0-bd8000ad95b2",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b3bc4c4a-571e-53d8-a41d-bed58e0eb31c",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "email: gm.ssh1@ghi-hotels.net",
+   "description": "compromised mailbox used to send",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'gm.ssh1@ghi-hotels.net']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.agent_tesla"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--3913da49-7f45-58ba-b52d-12a79643cb68",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b3bc4c4a-571e-53d8-a41d-bed58e0eb31c",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3d86eb80-7a88-576c-b9d5-b53915fc4be8",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "email-subject: RFQ n.º 534236524 (Imágenes de muestra)",
+   "description": "email subject",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-message:subject = 'RFQ n.º 534236524 (Imágenes de muestra)']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.agent_tesla"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ae73c6c4-3d6d-5f78-bc96-b55a6e3a548e",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--3d86eb80-7a88-576c-b9d5-b53915fc4be8",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--35e12c4c-5003-5894-9542-d561d3b7cb22",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "ipv4: 189.232.124.16",
+   "description": "SMTP submission client",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '189.232.124.16']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.agent_tesla"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f270729a-adea-56de-b8ea-7887734c19be",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--35e12c4c-5003-5894-9542-d561d3b7cb22",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3ba1de21-d974-59fa-85a8-7670ebf06698",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "md5: d62e6c721dbddf24a2feec867f42dcab",
+   "description": "stage 1 VB.NET loader (Adisalix.exe)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.MD5 = 'd62e6c721dbddf24a2feec867f42dcab']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.agent_tesla"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--036ca209-b7b0-566c-bcc1-b914015ebadc",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--3ba1de21-d974-59fa-85a8-7670ebf06698",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--952f31fb-5088-5ebb-a555-168e0caffe9b",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "sha256: 638d09b0c44f5caeb4efad9188c195e343879be4909add8c356544b756ffcc27",
+   "description": "RAR5 attachment disguised as .gz (RFQ lure)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '638d09b0c44f5caeb4efad9188c195e343879be4909add8c356544b756ffcc27']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.agent_tesla"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--26f774fc-738f-506f-b198-c2c64d17fe02",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--952f31fb-5088-5ebb-a555-168e0caffe9b",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2e25878f-bd94-5ea3-8057-bc402fedb1fb",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "sha256: 64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf",
+   "description": "stage 1 VB.NET loader (Adisalix.exe)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.agent_tesla"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c6d651f8-b3b4-595a-9207-5843f86006a7",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--2e25878f-bd94-5ea3-8057-bc402fedb1fb",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e9299f0f-8c19-51f9-b96c-6f8b84822a56",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "sha256: a694fb11cdb6e1c8a10caa0c2a78542478c4602b731c768e3af0579d799ba323",
+   "description": "stage 2 .NET Reactor DLL (Ciaderav.dll)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'a694fb11cdb6e1c8a10caa0c2a78542478c4602b731c768e3af0579d799ba323']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.agent_tesla"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--3dd747f5-9d61-5057-8bc1-0ca4e1182244",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--e9299f0f-8c19-51f9-b96c-6f8b84822a56",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8994b28a-f975-571f-8c47-fe0e964eb2fb",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:37:27.000Z",
+   "modified": "2026-11-27T19:37:27.000Z",
+   "name": "email: phongsathorn.m@msgthailand.com",
+   "description": "compromised mailbox used to send (Kerio 72.zyplus.com)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'phongsathorn.m@msgthailand.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:37:27.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--69d799ca-fbcb-5d53-8456-2e1ada8d99ef",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:37:27.000Z",
+   "modified": "2026-11-27T19:37:27.000Z",
+   "name": "ipv4: 43.229.149.72",
+   "description": "SMTP relay (compromised mail server 72.zyplus.com)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '43.229.149.72']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:37:27.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--07ce8edd-f6c2-5c36-8e91-8d86fee73cf3",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:53:48.000Z",
+   "modified": "2026-11-27T19:53:48.000Z",
+   "name": "email: ventas@franekernl.com",
+   "description": "reply-to address (attacker contact)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'ventas@franekernl.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:53:48.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5e6083a7-4ff9-5a8d-814c-738cfe1648a1",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:53:48.000Z",
+   "modified": "2026-11-27T19:53:48.000Z",
+   "name": "email-subject: COMPROBANTE DE PAGO_11.27.2026",
+   "description": "email subject",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-message:subject = 'COMPROBANTE DE PAGO_11.27.2026']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:53:48.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7d99cae0-e519-5be5-82dc-3cbf53810888",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:53:48.000Z",
+   "modified": "2026-11-27T19:53:48.000Z",
+   "name": "ipv4: 31.56.54.104",
+   "description": "SMTP client / origin IP",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '31.56.54.104']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:53:48.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7b88842e-0cce-5388-a447-bbdedd065e38",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:53:48.000Z",
+   "modified": "2026-11-27T19:53:48.000Z",
+   "name": "md5: 350dcdda64b69fed15ef718e7f978302",
+   "description": "malicious attachment (rar)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.MD5 = '350dcdda64b69fed15ef718e7f978302']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:53:48.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f0acb3a7-bd1f-5330-8ad6-e085e6a24b59",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:53:48.000Z",
+   "modified": "2026-11-27T19:53:48.000Z",
+   "name": "md5: f3514f263b64221d41f21b5b80eeda5c",
+   "description": "malicious attachment (text)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.MD5 = 'f3514f263b64221d41f21b5b80eeda5c']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:53:48.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--500392da-4190-5b20-bee2-27a575d44000",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:53:48.000Z",
+   "modified": "2026-11-27T19:53:48.000Z",
+   "name": "sha256: 1ba6f169a3da4e80369ba75c6adc8a25c152bace7bddf55d2c67cd4d566e36e9",
+   "description": "malicious attachment (rar): Escanear recibo de pago_2026-11-27_095840.pdf.lzh",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '1ba6f169a3da4e80369ba75c6adc8a25c152bace7bddf55d2c67cd4d566e36e9']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:53:48.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4d5da5dd-ec0b-527f-81c4-fe50dfd03b3d",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-27T19:53:48.000Z",
+   "modified": "2026-11-27T19:53:48.000Z",
+   "name": "sha256: e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1",
+   "description": "malicious attachment (text): Escanear recibo de pago_2026-11-27_095840.pdf.lzh.js",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = 'e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-27T19:53:48.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "malware",
+   "spec_version": "2.1",
+   "id": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "created": "2026-11-27T00:00:00.000Z",
+   "modified": "2026-11-27T00:00:00.000Z",
+   "name": "win.agent_tesla",
+   "is_family": true,
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  }
+ ]
+}
