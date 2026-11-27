@@ -1,0 +1,34 @@
+{
+ "2026-11": {
+  "emails_analyzed": 54,
+  "verdicts": {
+   "LIMPIO": 3,
+   "MALICIOSO": 1,
+   "sin_adjunto": 50
+  },
+  "threats_blocked": 1,
+  "by_category": {
+   "virus": 1
+  },
+  "by_family": {
+   "unknown": 1
+  },
+  "shared": {
+   "malwarebazaar_samples": 2,
+   "yaraify_submissions": 2,
+   "threatfox_iocs": 0,
+   "triage_submissions": 0
+  },
+  "quarantined": 1,
+  "feed_iocs_total": 17,
+  "dmarc": {
+   "messages_reported": 0,
+   "aligned": 0,
+   "not_aligned": 0
+  },
+  "tls_rpt": {
+   "successful_sessions": 0,
+   "failed_sessions": 0
+  }
+ }
+}
