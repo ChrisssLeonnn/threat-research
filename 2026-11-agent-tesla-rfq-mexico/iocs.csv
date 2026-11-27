@@ -1,0 +1,15 @@
+type,value,role,first_seen_utc
+sha256,638d09b0c44f5caeb4efad9188c195e343879be4909add8c356544b756ffcc27,RAR5 attachment disguised as .gz,2026-11-26
+sha256,64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf,stage 1 VB.NET loader (Adisalix.exe),2026-11-26
+md5,d62e6c721dbddf24a2feec867f42dcab,stage 1 VB.NET loader (Adisalix.exe),2026-11-26
+imphash,f34d5f2d4577ed6d9ceec516c1f5a744,stage 1 imphash,2026-11-26
+sha256,a694fb11cdb6e1c8a10caa0c2a78542478c4602b731c768e3af0579d799ba323,stage 2 .NET Reactor DLL (Ciaderav.dll),2026-11-26
+sha256,6550ce37abcd53acd76f4cd7ad1e148c5307e910c7aa02d8a63b37d9987c773c,stage 3 carrier BMP #1,2026-11-26
+sha256,9c38afdf3dd3475338574026073938d041642d82b127a3cf740b3e1da799fe08,stage 3 carrier BMP #2,2026-11-26
+sha256,f3c117c62af0e302ff5f2ca5f846d42cf2596c6591d724f791244d874a48b2cf,stage 3 carrier BMP #3,2026-11-26
+email,gm.ssh1@ghi-hotels[.]net,compromised sending mailbox,2026-11-26
+email,asisplaza@rmadmon[.]com,spoofed From address,2026-11-26
+hostname,vps100075.inmotionhosting[.]com,SMTP relay (compromised mailbox host),2026-11-26
+ip,173.231.228[.]13,SMTP relay,2026-11-26
+ip,189.232.124[.]16,SMTP submission client,2026-11-26
+subject,RFQ n.º 534236524 (Imágenes de muestra),email subject,2026-11-26
