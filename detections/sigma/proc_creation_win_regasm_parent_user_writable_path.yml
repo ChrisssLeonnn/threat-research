@@ -1,0 +1,35 @@
+title: RegAsm Spawned by an Executable Running From a User-Writable Folder
+id: ce897e28-0c72-4d06-9346-55abcbc8ee54
+status: experimental
+description: |
+    Detects RegAsm.exe started by a process whose image lives in a user-writable folder (Downloads, Desktop, Temp, AppData, Public).
+    .NET loaders use this to hollow RegAsm.exe and run Agent Tesla. Seen in the November 2026 Spanish "RFQ" malspam campaign
+    against Mexican SMBs (stage 1 Adisalix.exe -> RegAsm.exe).
+references:
+    - https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico
+    - https://app.any.run/tasks/a34670d9-e4f5-4f54-988d-f88ab286f50a
+author: Christopher Leon
+date: 2026-11-27
+tags:
+    - attack.stealth
+    - attack.privilege-escalation
+    - attack.t1055.012
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_child:
+        Image|endswith: '\RegAsm.exe'
+    selection_parent:
+        ParentImage|contains:
+            - '\Downloads\'
+            - '\Desktop\'
+            - '\AppData\Local\Temp\'
+            - '\AppData\Roaming\'
+            - '\Users\Public\'
+    filter_main_dotnet_framework:
+        ParentImage|contains: '\Microsoft.NET\'
+    condition: all of selection_* and not 1 of filter_main_*
+falsepositives:
+    - Developers registering COM assemblies with a tool started from a user folder (rare)
+level: high

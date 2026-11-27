@@ -86,6 +86,7 @@ This is the same loader design Unit 42 described in May 2025: a benign-looking .
 ## Detection
 
 - YARA rule: [`Loader_VBNET_Adisalix_XOR9.yar`](Loader_VBNET_Adisalix_XOR9.yar). It is also deployed on YARAhub; it matches stage 1 and does not fire on stage 2 or the clean files I tested.
+- Sigma rules: [RegAsm hollowing from a user folder](../detections/sigma/proc_creation_win_regasm_parent_user_writable_path.yml) · [Spanish lure executable](../detections/sigma/proc_creation_win_spanish_business_lure_executable.yml)
 - IOCs: [`iocs.csv`](iocs.csv)
 - Shared with the community through MalwareBazaar, ThreatFox and YARAify.
 

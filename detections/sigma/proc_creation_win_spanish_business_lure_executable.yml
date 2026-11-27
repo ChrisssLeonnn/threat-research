@@ -1,0 +1,41 @@
+title: Executable With Spanish Business Lure Name Started From User Folder
+id: 5deb2946-0669-4a08-9877-f25f619b0100
+status: experimental
+description: |
+    Detects execution of a .exe whose name imitates a Spanish business document (RFQ, cotización, comprobante de pago, factura,
+    orden de compra, imágenes de muestra) from Downloads, Desktop or Temp, usually after the victim opens an archive attached
+    to malspam. Commodity stealers (Agent Tesla and others) aimed at Latin American SMBs use these lures.
+references:
+    - https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico
+author: Christopher Leon
+date: 2026-11-27
+tags:
+    - attack.execution
+    - attack.t1204.002
+    - attack.stealth
+    - attack.t1036.008
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_folder:
+        Image|contains:
+            - '\Downloads\'
+            - '\Desktop\'
+            - '\AppData\Local\Temp\'
+    selection_lure:
+        Image|contains:
+            - 'RFQ'
+            - 'Cotizaci'
+            - 'Comprobante'
+            - 'Factura'
+            - 'Orden de compra'
+            - 'Imágenes de muestra'
+            - 'Imagenes de muestra'
+            - 'Solicitud de'
+    selection_ext:
+        Image|endswith: '.exe'
+    condition: all of selection_*
+falsepositives:
+    - Legitimate software installers saved with an invoice-like name (very rare)
+level: medium

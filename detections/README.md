@@ -1,0 +1,23 @@
+# Detections
+
+Detection content that comes out of my investigations. Every rule is validated in CI (`sigma check`, YARA compile).
+
+## Sigma (Windows process creation)
+
+| Rule | Detects | Level | ATT&CK |
+|---|---|---|---|
+| [RegAsm spawned from a user-writable folder](sigma/proc_creation_win_regasm_parent_user_writable_path.yml) | .NET loader hollowing `RegAsm.exe` (Agent Tesla) | high | T1055.012 |
+| [Executable with a Spanish business-lure name](sigma/proc_creation_win_spanish_business_lure_executable.yml) | `RFQ…exe`, `Cotización…exe`, `Comprobante…exe` run from Downloads, Desktop or Temp | medium | T1204.002 · T1036.008 |
+| [WSH running double-extension JS from an archive](sigma/proc_creation_win_wscript_double_extension_js_from_archive.yml) | `.pdf.lzh.js` / `.pdf.js` droppers opened from RAR, 7z or ZIP | high | T1059.007 · T1036.007 |
+
+Convert to your SIEM with [sigma-cli](https://github.com/SigmaHQ/sigma-cli), for example `sigma convert -t splunk -p sysmon <rule>`.
+
+## YARA
+
+| Rule | Detects |
+|---|---|
+| [Loader_VBNET_Adisalix_XOR9_Nov2026](yara/Loader_VBNET_Adisalix_XOR9.yar) | VB.NET decoy loader with a stage-2 PE XORed `0xEB` every 9th byte. Also live on [YARAhub](https://yaraify.abuse.ch/user/52083/) |
+
+## Suricata
+
+Pending: added when C2 infrastructure is recovered (sandbox / Triage config extraction).

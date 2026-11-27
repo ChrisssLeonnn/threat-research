@@ -1,0 +1,21 @@
+name: validate-detections
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validators
+        run: pip install sigma-cli yara-python stix2
+      - name: Sigma (sigma check)
+        run: sigma check detections/sigma/
+      - name: YARA (compile)
+        run: python -c "import yara, glob; fs = glob.glob('detections/yara/*.yar') + glob.glob('*/*.yar'); [yara.compile(filepath=f) for f in fs]; print('YARA OK:', len(fs))"
+      - name: STIX 2.1 feed
+        run: python -c "import json, stix2; b = stix2.parse(json.load(open('feeds/iocs.stix2.json')), allow_custom=False); print('STIX OK:', len(b.objects), 'objects')"

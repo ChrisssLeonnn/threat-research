@@ -1,0 +1,44 @@
+title: Windows Script Host Running Double-Extension JavaScript From an Archive
+id: abfceb0c-ab25-40fe-ac45-235f625a595d
+status: experimental
+description: |
+    Detects wscript.exe or cscript.exe running a JavaScript file with a fake document extension (for example .pdf.lzh.js or
+    .pdf.js), or a script opened straight from an archive temp folder (WinRAR Rar$*, 7-Zip, Windows ZIP Temp1_*).
+    Seen in Spanish "COMPROBANTE DE PAGO" / "Pago FG" malspam against Mexican SMBs (Sept and Nov 2026) delivering RAR/LZH
+    archives with an obfuscated JS dropper.
+references:
+    - https://github.com/ChrisssLeonnn/threat-research
+author: Christopher Leon
+date: 2026-11-27
+tags:
+    - attack.execution
+    - attack.t1059.007
+    - attack.t1204.002
+    - attack.stealth
+    - attack.t1036.007
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith:
+            - '\wscript.exe'
+            - '\cscript.exe'
+    selection_double_ext:
+        CommandLine|contains:
+            - '.pdf.js'
+            - '.pdf.jse'
+            - '.pdf.lzh.js'
+            - '.pdf.lha.js'
+            - '.pdf.rar.js'
+            - '.doc.js'
+            - '.xls.js'
+    selection_archive_temp:
+        CommandLine|contains:
+            - '\AppData\Local\Temp\Rar$'
+            - '\AppData\Local\Temp\7z'
+            - '\AppData\Local\Temp\Temp1_'
+    condition: selection_img and (selection_double_ext or selection_archive_temp)
+falsepositives:
+    - Admin scripts distributed inside ZIP files and run without extracting (rare in SMB environments)
+level: high
