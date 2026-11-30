@@ -2,7 +2,7 @@
  "source": "Christopher Leon — github.com/ChrisssLeonnn/threat-research",
  "tlp": "CLEAR",
  "license": "CC0-1.0",
- "count": 17,
+ "count": 23,
  "indicators": [
   {
    "first_seen": "2026-11-26T23:11:00Z",
@@ -16,29 +16,9 @@
   },
   {
    "first_seen": "2026-11-26T23:11:00Z",
-   "type": "email",
-   "value": "gm.ssh1@ghi-hotels.net",
-   "role": "compromised mailbox used to send",
-   "family": "win.agent_tesla",
-   "category": "virus",
-   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
-   "incident": "manual-rfq"
-  },
-  {
-   "first_seen": "2026-11-26T23:11:00Z",
    "type": "email-subject",
    "value": "RFQ n.º 534236524 (Imágenes de muestra)",
    "role": "email subject",
-   "family": "win.agent_tesla",
-   "category": "virus",
-   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
-   "incident": "manual-rfq"
-  },
-  {
-   "first_seen": "2026-11-26T23:11:00Z",
-   "type": "ipv4",
-   "value": "189.232.124.16",
-   "role": "SMTP submission client",
    "family": "win.agent_tesla",
    "category": "virus",
    "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
@@ -173,6 +153,86 @@
    "category": "virus",
    "reference": "https://bazaar.abuse.ch/sample/e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1/",
    "incident": "20261127-195348-99dddd95"
+  },
+  {
+   "first_seen": "2026-11-29T20:45:07Z",
+   "type": "email",
+   "value": "gm.ssh1@ghi-hotels.net",
+   "role": "compromised mailbox used to send",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261129-204507-a582b1e6"
+  },
+  {
+   "first_seen": "2026-11-29T20:45:07Z",
+   "type": "email",
+   "value": "iprutsky@cmusa.com.pe",
+   "role": "sender address (may be spoofed)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261129-204507-a582b1e6"
+  },
+  {
+   "first_seen": "2026-11-29T20:45:07Z",
+   "type": "email-subject",
+   "value": "Solicitud de nuevos pedidos de venta y presupuestos",
+   "role": "email subject",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261129-204507-a582b1e6"
+  },
+  {
+   "first_seen": "2026-11-29T20:45:07Z",
+   "type": "ipv4",
+   "value": "189.232.124.16",
+   "role": "SMTP client / origin IP",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261129-204507-a582b1e6"
+  },
+  {
+   "first_seen": "2026-11-29T20:45:07Z",
+   "type": "md5",
+   "value": "376d1aaf811982f564a68e2690a710b5",
+   "role": "malicious attachment (pe)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/1e15ba90f0dfa86163197521a8351d08bc767aaec3dcfd0055aeaa3378f9604e/",
+   "incident": "20261129-204507-a582b1e6"
+  },
+  {
+   "first_seen": "2026-11-29T20:45:07Z",
+   "type": "md5",
+   "value": "c303f7d32bd68a7ea18627b8365edfb5",
+   "role": "malicious attachment (rar)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/6db96b6a3e3c4fe88c4216d79845abb0698566ea22d6bf5774594085926dc81b/",
+   "incident": "20261129-204507-a582b1e6"
+  },
+  {
+   "first_seen": "2026-11-29T20:45:07Z",
+   "type": "sha256",
+   "value": "1e15ba90f0dfa86163197521a8351d08bc767aaec3dcfd0055aeaa3378f9604e",
+   "role": "malicious attachment (pe): Especificaciones_de_la_cotización.xlam(~732 KB).exe",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/1e15ba90f0dfa86163197521a8351d08bc767aaec3dcfd0055aeaa3378f9604e/",
+   "incident": "20261129-204507-a582b1e6"
+  },
+  {
+   "first_seen": "2026-11-29T20:45:07Z",
+   "type": "sha256",
+   "value": "6db96b6a3e3c4fe88c4216d79845abb0698566ea22d6bf5774594085926dc81b",
+   "role": "malicious attachment (rar): Especificaciones_de_la_cotizaci�n.xlam(~732 KB).UU",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/6db96b6a3e3c4fe88c4216d79845abb0698566ea22d6bf5774594085926dc81b/",
+   "incident": "20261129-204507-a582b1e6"
   }
  ]
 }

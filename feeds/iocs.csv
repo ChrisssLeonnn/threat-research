@@ -1,8 +1,6 @@
 first_seen,type,value,role,family,category,reference,incident
 2026-11-26T23:11:00Z,email,asisplaza@rmadmon.com,spoofed From address (domain owner not involved),win.agent_tesla,virus,https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico,manual-rfq
-2026-11-26T23:11:00Z,email,gm.ssh1@ghi-hotels.net,compromised mailbox used to send,win.agent_tesla,virus,https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico,manual-rfq
 2026-11-26T23:11:00Z,email-subject,RFQ n.º 534236524 (Imágenes de muestra),email subject,win.agent_tesla,virus,https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico,manual-rfq
-2026-11-26T23:11:00Z,ipv4,189.232.124.16,SMTP submission client,win.agent_tesla,virus,https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico,manual-rfq
 2026-11-26T23:11:00Z,md5,d62e6c721dbddf24a2feec867f42dcab,stage 1 VB.NET loader (Adisalix.exe),win.agent_tesla,virus,https://bazaar.abuse.ch/sample/64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf/,manual-rfq
 2026-11-26T23:11:00Z,sha256,638d09b0c44f5caeb4efad9188c195e343879be4909add8c356544b756ffcc27,RAR5 attachment disguised as .gz (RFQ lure),win.agent_tesla,virus,https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico,manual-rfq
 2026-11-26T23:11:00Z,sha256,64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf,stage 1 VB.NET loader (Adisalix.exe),win.agent_tesla,virus,https://bazaar.abuse.ch/sample/64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf/,manual-rfq
@@ -16,3 +14,11 @@ first_seen,type,value,role,family,category,reference,incident
 2026-11-27T19:53:48Z,md5,f3514f263b64221d41f21b5b80eeda5c,malicious attachment (text),unknown,virus,https://bazaar.abuse.ch/sample/e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1/,20261127-195348-99dddd95
 2026-11-27T19:53:48Z,sha256,1ba6f169a3da4e80369ba75c6adc8a25c152bace7bddf55d2c67cd4d566e36e9,malicious attachment (rar): Escanear recibo de pago_2026-11-27_095840.pdf.lzh,unknown,virus,https://bazaar.abuse.ch/sample/1ba6f169a3da4e80369ba75c6adc8a25c152bace7bddf55d2c67cd4d566e36e9/,20261127-195348-99dddd95
 2026-11-27T19:53:48Z,sha256,e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1,malicious attachment (text): Escanear recibo de pago_2026-11-27_095840.pdf.lzh.js,unknown,virus,https://bazaar.abuse.ch/sample/e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1/,20261127-195348-99dddd95
+2026-11-29T20:45:07Z,email,gm.ssh1@ghi-hotels.net,compromised mailbox used to send,unknown,virus,,20261129-204507-a582b1e6
+2026-11-29T20:45:07Z,email,iprutsky@cmusa.com.pe,sender address (may be spoofed),unknown,virus,,20261129-204507-a582b1e6
+2026-11-29T20:45:07Z,email-subject,Solicitud de nuevos pedidos de venta y presupuestos,email subject,unknown,virus,,20261129-204507-a582b1e6
+2026-11-29T20:45:07Z,ipv4,189.232.124.16,SMTP client / origin IP,unknown,virus,,20261129-204507-a582b1e6
+2026-11-29T20:45:07Z,md5,376d1aaf811982f564a68e2690a710b5,malicious attachment (pe),unknown,virus,https://bazaar.abuse.ch/sample/1e15ba90f0dfa86163197521a8351d08bc767aaec3dcfd0055aeaa3378f9604e/,20261129-204507-a582b1e6
+2026-11-29T20:45:07Z,md5,c303f7d32bd68a7ea18627b8365edfb5,malicious attachment (rar),unknown,virus,https://bazaar.abuse.ch/sample/6db96b6a3e3c4fe88c4216d79845abb0698566ea22d6bf5774594085926dc81b/,20261129-204507-a582b1e6
+2026-11-29T20:45:07Z,sha256,1e15ba90f0dfa86163197521a8351d08bc767aaec3dcfd0055aeaa3378f9604e,malicious attachment (pe): Especificaciones_de_la_cotización.xlam(~732 KB).exe,unknown,virus,https://bazaar.abuse.ch/sample/1e15ba90f0dfa86163197521a8351d08bc767aaec3dcfd0055aeaa3378f9604e/,20261129-204507-a582b1e6
+2026-11-29T20:45:07Z,sha256,6db96b6a3e3c4fe88c4216d79845abb0698566ea22d6bf5774594085926dc81b,malicious attachment (rar): Especificaciones_de_la_cotizaci�n.xlam(~732 KB).UU,unknown,virus,https://bazaar.abuse.ch/sample/6db96b6a3e3c4fe88c4216d79845abb0698566ea22d6bf5774594085926dc81b/,20261129-204507-a582b1e6
