@@ -1,33 +1,36 @@
 {
  "2026-11": {
-  "emails_analyzed": 54,
+  "emails_analyzed": 115,
   "verdicts": {
-   "LIMPIO": 3,
-   "MALICIOSO": 1,
-   "sin_adjunto": 50
+   "LIMPIO": 53,
+   "MALICIOSO": 2,
+   "SOSPECHOSO": 1,
+   "dmarc": 6,
+   "sin_adjunto": 50,
+   "tlsrpt": 3
   },
-  "threats_blocked": 1,
+  "threats_blocked": 2,
   "by_category": {
-   "virus": 1
+   "virus": 2
   },
   "by_family": {
-   "unknown": 1
+   "unknown": 2
   },
   "shared": {
-   "malwarebazaar_samples": 2,
-   "yaraify_submissions": 2,
+   "malwarebazaar_samples": 4,
+   "yaraify_submissions": 4,
    "threatfox_iocs": 0,
    "triage_submissions": 0
   },
-  "quarantined": 1,
-  "feed_iocs_total": 17,
+  "quarantined": 2,
+  "feed_iocs_total": 23,
   "dmarc": {
-   "messages_reported": 0,
-   "aligned": 0,
-   "not_aligned": 0
+   "messages_reported": 24,
+   "aligned": 23,
+   "not_aligned": 1
   },
   "tls_rpt": {
-   "successful_sessions": 0,
+   "successful_sessions": 8,
    "failed_sessions": 0
   }
  }
