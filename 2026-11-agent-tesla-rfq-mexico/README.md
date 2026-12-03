@@ -1,13 +1,15 @@
-# Spanish "RFQ" malspam → VB.NET loader → .NET Reactor DLL → pixel-encoded payload (Agent Tesla)
+# Spanish "RFQ" malspam → VB.NET loader → .NET Reactor DLL → pixel-encoded payload (XWorm)
 
-*Christopher Leon · 2026-11-27 · TLP:CLEAR*
+*Christopher Leon · 2026-11-27 · updated 2026-12-03 · TLP:CLEAR*
+
+> **Update 2026-12-03: the family is XWorm, not Agent Tesla.** Sandbox runs that finished after this report (Triage, VMRay) detect an XWorm payload and extract its C2, `vallxx[.]duckdns[.]org:4689`. The Agent Tesla label below came from antivirus names on the loader while the payload was still encrypted. The static findings stand, and an independent analyst reproduced them on the MalwareBazaar sample page. The same stolen mailbox went on to send Agent Tesla: see the [follow-up](../2026-12-stolen-mailbox-xworm-agent-tesla-mexico/).
 
 ## TL;DR
 
 - **Lure:** Spanish-language request for quotation, *"RFQ n.º 534236524 (Imágenes de muestra)"*, received by a Mexican jewelry SMB on 2026-11-26 23:11 UTC.
 - **Delivery:** a `.gz` attachment that is really a **RAR5** archive with a .NET executable inside.
 - **Chain:** VB.NET decoy app → resource XOR-decoded into a **.NET Reactor**-protected DLL → final payload hidden in the pixels of **3 BMP resources** → injection into `RegAsm.exe`.
-- **Family:** Agent Tesla per VirusTotal consensus (34/68). Stages 1 and 2 were reversed statically; dynamic behaviour comes from a public ANY.RUN task. The stage 3 payload stays encrypted.
+- **Family:** XWorm (corrected on 2026-12-03; first published as Agent Tesla, following a VirusTotal consensus of 34/68). Stages 1 and 2 were reversed statically; dynamic behaviour comes from a public ANY.RUN task. The stage 3 payload stays encrypted.
 - **Infrastructure:** a compromised hotel mailbox on an InMotion Hosting VPS sent the mail, with the From spoofed to a Mexican domain whose DMARC policy was `p=none`.
 
 ## 1. Email

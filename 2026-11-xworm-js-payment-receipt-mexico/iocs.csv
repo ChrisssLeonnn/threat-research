@@ -1,0 +1,12 @@
+type,value,role,first_seen_utc
+sha256,1ba6f169a3da4e80369ba75c6adc8a25c152bace7bddf55d2c67cd4d566e36e9,RAR5 attachment disguised as .pdf.lzh,2026-11-27
+md5,350dcdda64b69fed15ef718e7f978302,RAR5 attachment disguised as .pdf.lzh,2026-11-27
+sha256,e04612fed47e2f78f8b13c6a24682983ff8007a975432207e6b56b61d7467ce1,JavaScript dropper (.pdf.lzh.js) -> XWorm,2026-11-27
+md5,f3514f263b64221d41f21b5b80eeda5c,JavaScript dropper (.pdf.lzh.js) -> XWorm,2026-11-27
+ip:port,196.251.102[.]231:7007,XWorm C2 (Triage config extraction; AS403005),2026-11-27
+email,phongsathorn.m@msgthailand[.]com,compromised sending mailbox (authenticated user on Kerio Connect),2026-11-27
+email,ventas@franekernl[.]com,Reply-To address,2026-11-27
+ip,31.56.54[.]104,SMTP submission client (AS58232),2026-11-27
+hostname,72.zyplus[.]com,first relay (Kerio Connect 9.4.1; host of the compromised mailbox),2026-11-27
+ip,43.229.149[.]72,first relay (AS56309),2026-11-27
+subject,COMPROBANTE DE PAGO_11.27.2026,email subject,2026-11-27

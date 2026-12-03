@@ -1,0 +1,24 @@
+type,value,role,first_seen_utc
+email,gm.ssh1@ghi-hotels[.]net,compromised sending mailbox (X-Authenticated-Sender) on all four mails,2026-11-26
+ip,189.232.124[.]16,SMTP submission client on all four mails (Telmex broadband MX),2026-11-26
+hostname,vps100075.inmotionhosting[.]com,SMTP relay (host of the compromised mailbox),2026-11-26
+ip,173.231.228[.]13,SMTP relay; legitimate mail host of the abused domain so do not block blindly,2026-11-26
+domain,vallxx.duckdns[.]org,XWorm C2 of the mail 1 payload; port 4689 (Triage config extraction),2026-11-26
+ip:port,196.251.102[.]69:4689,XWorm C2; address of vallxx.duckdns[.]org on 2026-12-03 (AS403005),2026-11-26
+sha256,64fe92d83db4cbcc914c6406d802a082bdd48a174a702e1bea1a3b0d5c295bbf,mail 1 VB.NET decoy loader (Adisalix) -> XWorm,2026-11-26
+sha256,6db96b6a3e3c4fe88c4216d79845abb0698566ea22d6bf5774594085926dc81b,mail 2 RAR5 attachment disguised as .UU,2026-11-29
+sha256,1e15ba90f0dfa86163197521a8351d08bc767aaec3dcfd0055aeaa3378f9604e,mail 2 .NET executable -> Agent Tesla,2026-11-29
+md5,376d1aaf811982f564a68e2690a710b5,mail 2 .NET executable -> Agent Tesla,2026-11-29
+sha256,cf32871bbb044e90e91b4b47d8bf4fbc089610f8e98006b3aa0c586d30583d12,.NET DLL stored unencrypted inside the mail 2 executable (offset 538376),2026-11-29
+sha256,e86510ecb5a9daa17fad6beb05f98bf4011ce255343c981f9eaede3831086522,mail 3 RAR5 attachment disguised as .gz,2026-12-03
+sha256,b9f3a9ac909bdee34ca68c8ff1e133f7150392dca18d122181826effb8b57a2e,mail 4 RAR5 attachment disguised as .arj,2026-12-03
+sha256,2164bc9036ed93680bf83b1a3c49d1986105b8cd58e2f961cff54deb3cf970b8,mails 3 and 4 VB.NET decoy loader (Enegimatid) -> Agent Tesla,2026-12-03
+md5,2e3c3a8a8659f31c1d92dc3260c7e2b3,mails 3 and 4 VB.NET decoy loader (Enegimatid) -> Agent Tesla,2026-12-03
+sha256,dbb6c36fdbce638a4a484cac2ee860922f8a6b11c8e61d396e36bfb36a39bf40,related: third-party sample matched by the stage 1 YARA rule (MalwareBazaar label DarkTortilla),2026-12-02
+sha256,6e3e9e0ec4b1e0de014dc0324a385cc9b7000b37bc7474343202d321b16c09f0,related: third-party sample matched by the stage 1 YARA rule (MalwareBazaar label Agent Tesla),2026-11-30
+email,iprutsky@cmusa[.]com[.]pe,spoofed From address of mail 2 (domain owner not involved),2026-11-29
+email,administracion@oktomx[.]com,spoofed From address of mail 3 (domain owner not involved),2026-12-03
+email,ccanosa@uta[.]org[.]ar,spoofed From address of mail 4 (domain owner not involved),2026-12-03
+subject,Solicitud de nuevos pedidos de venta y presupuestos,email subject of mail 2,2026-11-29
+subject,"¿Podría , por favor, proporcionar lo que se adjunta de inmediato?",email subject of mail 3,2026-12-03
+subject,OFERTA URGENTE POR EL MATERIAL QUE SE ADJUNTA.,email subject of mail 4,2026-12-03

@@ -13,3 +13,5 @@ hostname,vps100075.inmotionhosting[.]com,SMTP relay (compromised mailbox host),2
 ip,173.231.228[.]13,SMTP relay,2026-11-26
 ip,189.232.124[.]16,SMTP submission client,2026-11-26
 subject,RFQ n.º 534236524 (Imágenes de muestra),email subject,2026-11-26
+domain,vallxx.duckdns[.]org,XWorm C2; port 4689 (Triage config extraction; added 2026-12-03),2026-11-26
+ip:port,196.251.102[.]69:4689,XWorm C2; address of vallxx.duckdns[.]org on 2026-12-03,2026-11-26
