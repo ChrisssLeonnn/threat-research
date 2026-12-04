@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--fd073d88-9a04-516a-afb0-04e63d3bd609",
+ "id": "bundle--a6e2d4af-9100-536c-b580-30b7e1093ecd",
  "objects": [
   {
    "type": "identity",
@@ -86,6 +86,42 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
+   "id": "indicator--b3bc4c4a-571e-53d8-a41d-bed58e0eb31c",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "email: gm.ssh1@ghi-hotels.net",
+   "description": "compromised mailbox used to send",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'gm.ssh1@ghi-hotels.net']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.xworm"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ba5c0fc3-7422-5edc-bb5e-43e755f3c2b6",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b3bc4c4a-571e-53d8-a41d-bed58e0eb31c",
+   "target_ref": "malware--e967d1c6-5b2f-5259-87c8-ee3999aa8d4d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
    "id": "indicator--3d86eb80-7a88-576c-b9d5-b53915fc4be8",
    "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
    "created": "2026-11-26T23:11:00.000Z",
@@ -114,6 +150,42 @@
    "modified": "2026-11-26T23:11:00.000Z",
    "relationship_type": "indicates",
    "source_ref": "indicator--3d86eb80-7a88-576c-b9d5-b53915fc4be8",
+   "target_ref": "malware--e967d1c6-5b2f-5259-87c8-ee3999aa8d4d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--35e12c4c-5003-5894-9542-d561d3b7cb22",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "name": "ipv4: 189.232.124.16",
+   "description": "SMTP submission client",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '189.232.124.16']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-26T23:11:00.000Z",
+   "labels": [
+    "virus",
+    "win.xworm"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1e01c587-2899-5f8a-bc34-f711166cfc4d",
+   "created": "2026-11-26T23:11:00.000Z",
+   "modified": "2026-11-26T23:11:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--35e12c4c-5003-5894-9542-d561d3b7cb22",
    "target_ref": "malware--e967d1c6-5b2f-5259-87c8-ee3999aa8d4d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -662,42 +734,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--b3bc4c4a-571e-53d8-a41d-bed58e0eb31c",
-   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
-   "created": "2026-11-29T20:45:07.000Z",
-   "modified": "2026-11-29T20:45:07.000Z",
-   "name": "email: gm.ssh1@ghi-hotels.net",
-   "description": "compromised mailbox used to send",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[email-addr:value = 'gm.ssh1@ghi-hotels.net']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-29T20:45:07.000Z",
-   "labels": [
-    "virus",
-    "win.agent_tesla"
-   ],
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "spec_version": "2.1",
-   "id": "relationship--3913da49-7f45-58ba-b52d-12a79643cb68",
-   "created": "2026-11-29T20:45:07.000Z",
-   "modified": "2026-11-29T20:45:07.000Z",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--b3bc4c4a-571e-53d8-a41d-bed58e0eb31c",
-   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--deaf30b7-d6a6-5558-8d13-5c869316462b",
    "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
    "created": "2026-11-29T20:45:07.000Z",
@@ -762,42 +798,6 @@
    "modified": "2026-11-29T20:45:07.000Z",
    "relationship_type": "indicates",
    "source_ref": "indicator--6ec2a2f0-2a30-5c6c-80ca-e5b9ae234411",
-   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--35e12c4c-5003-5894-9542-d561d3b7cb22",
-   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
-   "created": "2026-11-29T20:45:07.000Z",
-   "modified": "2026-11-29T20:45:07.000Z",
-   "name": "ipv4: 189.232.124.16",
-   "description": "SMTP client / origin IP",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '189.232.124.16']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-29T20:45:07.000Z",
-   "labels": [
-    "virus",
-    "win.agent_tesla"
-   ],
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "spec_version": "2.1",
-   "id": "relationship--f270729a-adea-56de-b8ea-7887734c19be",
-   "created": "2026-11-29T20:45:07.000Z",
-   "modified": "2026-11-29T20:45:07.000Z",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--35e12c4c-5003-5894-9542-d561d3b7cb22",
    "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -919,7 +919,7 @@
    "created": "2026-11-29T20:45:07.000Z",
    "modified": "2026-11-29T20:45:07.000Z",
    "name": "sha256: 6db96b6a3e3c4fe88c4216d79845abb0698566ea22d6bf5774594085926dc81b",
-   "description": "malicious attachment (rar): Especificaciones_de_la_cotizaci�n.xlam(~732 KB).UU",
+   "description": "malicious attachment (rar): Especificaciones_de_la_cotización.xlam(~732 KB).UU",
    "indicator_types": [
     "malicious-activity"
    ],
@@ -1171,7 +1171,7 @@
    "created": "2026-12-03T15:45:06.000Z",
    "modified": "2026-12-03T15:45:06.000Z",
    "name": "sha256: e86510ecb5a9daa17fad6beb05f98bf4011ce255343c981f9eaede3831086522",
-   "description": "malicious attachment (rar): Proporcionar informaci�n.gz",
+   "description": "malicious attachment (rar): Proporcionar información.gz",
    "indicator_types": [
     "malicious-activity"
    ],
@@ -1315,7 +1315,7 @@
    "created": "2026-12-03T16:50:07.000Z",
    "modified": "2026-12-03T16:50:07.000Z",
    "name": "sha256: b9f3a9ac909bdee34ca68c8ff1e133f7150392dca18d122181826effb8b57a2e",
-   "description": "malicious attachment (rar): Pedido de material, seg�n se adjunta.arj",
+   "description": "malicious attachment (rar): Pedido de material, según se adjunta.arj",
    "indicator_types": [
     "malicious-activity"
    ],
