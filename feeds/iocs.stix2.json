@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a6e2d4af-9100-536c-b580-30b7e1093ecd",
+ "id": "bundle--708e3552-629c-5009-b7fb-22ead5b2e36b",
  "objects": [
   {
    "type": "identity",
@@ -1339,6 +1339,167 @@
    "relationship_type": "indicates",
    "source_ref": "indicator--f8bfcbab-8b32-54ed-9dc9-e4af63700b38",
    "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ce1efbde-a0ab-5b8e-a6a6-d7d4f6534b34",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-09T06:38:06.000Z",
+   "modified": "2026-12-09T06:38:06.000Z",
+   "name": "email: orders@marverix.com",
+   "description": "sender address (may be spoofed)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'orders@marverix.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T06:38:06.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d814c2ce-7737-5ffc-bf77-5be22f1c3ef5",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-09T06:38:06.000Z",
+   "modified": "2026-12-09T06:38:06.000Z",
+   "name": "email-subject: Notificación de orden de compra",
+   "description": "email subject",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-message:subject = 'Notificación de orden de compra']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T06:38:06.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bb333657-3055-5a4b-9d6e-8c58e019fa0f",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-09T06:38:06.000Z",
+   "modified": "2026-12-09T06:38:06.000Z",
+   "name": "ipv4: 85.17.162.204",
+   "description": "SMTP client / origin IP",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '85.17.162.204']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T06:38:06.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--162174d4-1fe1-54a7-950d-7aaab639e988",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-09T06:38:06.000Z",
+   "modified": "2026-12-09T06:38:06.000Z",
+   "name": "md5: 00113b7e16b1d28fe8968fe7c3f2a658",
+   "description": "malicious attachment (rar)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.MD5 = '00113b7e16b1d28fe8968fe7c3f2a658']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T06:38:06.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ca9bc256-d4c5-5a0a-b39b-74a84bc50d46",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-09T06:38:06.000Z",
+   "modified": "2026-12-09T06:38:06.000Z",
+   "name": "md5: 0af21f12631cf55329158c3564ae9f2b",
+   "description": "malicious attachment (text)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.MD5 = '0af21f12631cf55329158c3564ae9f2b']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T06:38:06.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ed855282-2e94-5cc7-892d-50aab47ae829",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-09T06:38:06.000Z",
+   "modified": "2026-12-09T06:38:06.000Z",
+   "name": "sha256: 3ccfebd706bded7d48d168a46a4f1718884517ffb339aebbfe8c624d30a9672f",
+   "description": "malicious attachment (text): Payment Confirmation.JS",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '3ccfebd706bded7d48d168a46a4f1718884517ffb339aebbfe8c624d30a9672f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T06:38:06.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ba88d9b8-4cce-5a30-a2e8-7a2954905d7d",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-09T06:38:06.000Z",
+   "modified": "2026-12-09T06:38:06.000Z",
+   "name": "sha256: 7a9dc0b69a64c8a77eb0eaf3370b3cfb55adf63bccae31d44a25ac11f9b1b326",
+   "description": "malicious attachment (rar): Se adjunta orden de compra.rar",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '7a9dc0b69a64c8a77eb0eaf3370b3cfb55adf63bccae31d44a25ac11f9b1b326']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T06:38:06.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

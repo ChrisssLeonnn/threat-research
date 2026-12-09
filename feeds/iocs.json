@@ -2,7 +2,7 @@
  "source": "Christopher Leon — github.com/ChrisssLeonnn/threat-research",
  "tlp": "CLEAR",
  "license": "CC0-1.0",
- "count": 37,
+ "count": 44,
  "indicators": [
   {
    "first_seen": "2026-11-26T23:11:00Z",
@@ -373,6 +373,76 @@
    "category": "virus",
    "reference": "https://bazaar.abuse.ch/sample/b9f3a9ac909bdee34ca68c8ff1e133f7150392dca18d122181826effb8b57a2e/",
    "incident": "20261203-165007-35170eb1"
+  },
+  {
+   "first_seen": "2026-12-09T06:38:06Z",
+   "type": "email",
+   "value": "orders@marverix.com",
+   "role": "sender address (may be spoofed)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261209-063806-46aa6c53"
+  },
+  {
+   "first_seen": "2026-12-09T06:38:06Z",
+   "type": "email-subject",
+   "value": "Notificación de orden de compra",
+   "role": "email subject",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261209-063806-46aa6c53"
+  },
+  {
+   "first_seen": "2026-12-09T06:38:06Z",
+   "type": "ipv4",
+   "value": "85.17.162.204",
+   "role": "SMTP client / origin IP",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "",
+   "incident": "20261209-063806-46aa6c53"
+  },
+  {
+   "first_seen": "2026-12-09T06:38:06Z",
+   "type": "md5",
+   "value": "00113b7e16b1d28fe8968fe7c3f2a658",
+   "role": "malicious attachment (rar)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/7a9dc0b69a64c8a77eb0eaf3370b3cfb55adf63bccae31d44a25ac11f9b1b326/",
+   "incident": "20261209-063806-46aa6c53"
+  },
+  {
+   "first_seen": "2026-12-09T06:38:06Z",
+   "type": "md5",
+   "value": "0af21f12631cf55329158c3564ae9f2b",
+   "role": "malicious attachment (text)",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/3ccfebd706bded7d48d168a46a4f1718884517ffb339aebbfe8c624d30a9672f/",
+   "incident": "20261209-063806-46aa6c53"
+  },
+  {
+   "first_seen": "2026-12-09T06:38:06Z",
+   "type": "sha256",
+   "value": "3ccfebd706bded7d48d168a46a4f1718884517ffb339aebbfe8c624d30a9672f",
+   "role": "malicious attachment (text): Payment Confirmation.JS",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/3ccfebd706bded7d48d168a46a4f1718884517ffb339aebbfe8c624d30a9672f/",
+   "incident": "20261209-063806-46aa6c53"
+  },
+  {
+   "first_seen": "2026-12-09T06:38:06Z",
+   "type": "sha256",
+   "value": "7a9dc0b69a64c8a77eb0eaf3370b3cfb55adf63bccae31d44a25ac11f9b1b326",
+   "role": "malicious attachment (rar): Se adjunta orden de compra.rar",
+   "family": "unknown",
+   "category": "virus",
+   "reference": "https://bazaar.abuse.ch/sample/7a9dc0b69a64c8a77eb0eaf3370b3cfb55adf63bccae31d44a25ac11f9b1b326/",
+   "incident": "20261209-063806-46aa6c53"
   }
  ]
 }
