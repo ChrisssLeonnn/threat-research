@@ -1,4 +1,4 @@
-# Purchase-order lure → padded JScript → reversed-base64 CAB → LuaJIT loader → FormBook
+# Purchase-order lure → padded JScript → reversed-base64 CAB → LuaJIT loader → XLoader (FormBook)
 
 *Christopher Leon · 2026-12-10 · TLP:CLEAR*
 
@@ -7,7 +7,8 @@
 - **Lure:** a Spanish "purchase order notification" sent to undisclosed recipients. It reached a small business in Mexico on 2026-12-09 at 06:37 UTC and was quarantined about one minute later.
 - **Sender:** infrastructure that belongs to the attacker, not a stolen mailbox. The domain `marverix[.]com` was registered on 2026-11-18 and sends from its own mail server on LeaseWeb (`85.17.162[.]204`). SPF and DMARC pass.
 - **Chain:** RAR5 → 2.2 MB JScript padded with Albanian filler text and `\u2655` (♕) runs → base64 stored backwards → CAB in `Documents` → `expand.exe` → renamed LuaJIT runtime plus an obfuscated Lua loader → ETW patching, a hidden Run value and a PE mapped into its own memory.
-- **Payload:** **FormBook.** Triage flags it with its FormBook memory rule (score 10/10 on Windows 10 and 11) and Intezer classifies it as FormBook by code reuse. Neither run produced a configuration or network traffic, so no C2 is listed.
+- **Payload:** **XLoader, the current name of FormBook.** Triage flags it with its FormBook memory rule (score 10/10 on Windows 10 and 11) and Intezer classifies it as FormBook by code reuse. Neither run produced a configuration or network traffic. I decrypted the core's 175 strings and 81 of its 91 encrypted functions without running it, including the C2 decoder, but the C2 list itself stays behind a key built at run time, so no C2 is listed.
+- **Earlier reporting:** Morphisec documented the same JScript → LuaJIT → Lua loader → XLoader chain on 2026-11-01, with Greek and Slovenian lures. This sample is a later build of that loader: it adds the CAB and `expand.exe` step, swaps the scheduled task for a Run value that Regedit cannot show, and now targets Mexico from attacker-owned infrastructure. See [section 5](#5-earlier-reporting-and-what-changed).
 - **Why it matters:** public sandboxes that ran the original JScript crashed before reaching the payload and named no family. The three inner stages were pulled out by static analysis and emulation, then shared on MalwareBazaar and YARAify. Once uploaded on its own, the payload was identified within minutes.
 
 ## 1. Email
@@ -81,12 +82,27 @@ The script is one 522 KB line: a custom bytecode interpreter driven by coroutine
 - **Strings left by the author,** inside the encrypted constants: `[+] hidden run value written: %s`, `[!] .mui file not found: %s`, `[!] cannot get process path`, `[!] no SID`. The FFI declarations carry comments such as `/* ---- added for NtSetValueKey hidden Run value ---- */` and `// needed by getProcessPath (was missing)`.
 - **Why the sandboxes crashed, an inference:** `NtTerminateProcess` is an x86 stdcall function that must pop its arguments. Once it is patched with a bare `ret`, the process cannot exit cleanly. Triage recorded WerFault on `wzxXqnX.exe` on Windows 10 and 11 and no network traffic.
 
-### 3.3 Embedded PE
+### 3.3 Packed PE and XLoader core
 
 - x86, one `.text` section, no imports and no relocations. The header timestamp is 2021-02-09, probably fake.
 - The first bytes are `4D 5A 45 52 E8 00 00 00 00 58 …`, the stub that lets a PE also run as raw shellcode (the pe_to_shellcode technique).
-- About 8 KB of code, followed by roughly 270 KB of encrypted data. Under Speakeasy emulation it spent about 23 million instructions before allocating an RWX region and writing new code into it. That code has no readable strings, builds its strings on the stack and still carries encrypted data.
+- About 8 KB of packer code, followed by roughly 270 KB of encrypted data. The packer first walks memory one dword at a time looking for a marker, which costs about 23 million instructions under emulation and slows sandboxes and emulators. It then allocates a read-write-execute region of `0x46000` bytes, the image size, and decrypts the core into it.
+- The decrypted core, dumped from Speakeasy, matches the XLoader layout that Zscaler and Morphisec describe:
+  - 742 function prologues and no strings in the clear: no version, no URL, no `XLNG` marker;
+  - 13 `call $+5; pop eax; ret` stubs that return the address of the data or code placed right after them;
+  - placeholder constants such as `push 0x88888888; pop eax; ret` and `0x11111123`, which the core patches at run time;
+  - `0x90909090` markers around functions that stay encrypted until they are called;
+  - about 84 KB of encrypted data at the end of the region.
 - Uploaded on its own, the PE ran to completion in [Triage](https://tria.ge/reports/261210-gm5ehsaw81/): FormBook, 10/10, detected by the FormBook rule on the unpacked memory region. Intezer agrees. No configuration was extracted and no network traffic was seen in 150 seconds.
+- **Strings.** All 175 strings are encrypted. Each one sits in a small function that writes its bytes on the stack and calls a shared decryptor (`0xa2a1` in the dump). The key is a fixed 20-byte table XOR a byte that changes for each string. The cipher subtracts neighbouring bytes, applies RC4 and subtracts again, the scheme [c2-idang](https://github.com/zv9uvr/c2-idang) describes for an October 8.x build. Decrypted without running the core, they give:
+  - 64 Base64 strings, the first of several layers that protect the C2 slots;
+  - one separate 20-character Base64 string, which matches the separately encrypted host that Morphisec describes;
+  - 12 injection hosts, all different from Morphisec's list: `at.exe`, `ARP.EXE`, `wiaacmgr.exe`, `PING.EXE`, `sxstrace.exe`, `RMActivate.exe`, `setupugc.exe`, `SearchFilterHost.exe`, `wextract.exe`, `psr.exe`, `ROUTE.EXE`, `msfeedssync.exe`;
+  - theft targets: Chrome, Edge and Opera login data, Firefox `logins.json`, Outlook profiles, Foxmail and the Windows Vault (`vaultcli.dll`);
+  - the HTTP headers of the form POST to the C2, and `PowerShell.exe -noexit` with `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser` for running downloaded scripts.
+- **Encrypted functions.** Each protected function sits between two 6-byte markers. A wrapper fills a descriptor with the encrypted markers and two 32-bit values. One value is in the wrapper and the other comes from its caller. The key is a fixed table XOR the two values. Both values are constants in the code for most functions, so 76 of the 91 protected functions open statically. A 2³² search over the combined value, the method [c2-idang](https://github.com/zv9uvr/c2-idang) used, opened 5 more; each result was confirmed by both markers. One of these 5 is the C2 decoder: it holds the 64 calls to the slot strings.
+- **Emulation.** Speakeasy stops early because it does not implement `RtlGetProcessHeaps`. With a stub for that call, the core passes its initialization, opens five protected functions and reads the first `0x400` bytes of `C:\Windows\system32\ntdll.dll` from disk. It stops there because the emulator has no real `ntdll.dll`.
+- **C2 not recovered.** According to [Zscaler](https://www.zscaler.com/blogs/security-research/latest-xloader-obfuscation-methods-and-network-protocol), since version 8.1 XLoader keeps about 65 C2 addresses and decrypts each one only when it uses it; most of them are decoys. In [c2-idang](https://github.com/zv9uvr/c2-idang)'s build, the last layer of the slot decryption and the real host are handled by code in a second protection layer, regions keyed by a value computed at run time, which needed a debugger on Windows to read. That layer is present here too, and neither Triage nor my emulation reached it, so this report lists no C2. For its own sample, Morphisec decrypted 64 candidate hosts plus one host encrypted separately, and noted that the list alone does not tell the real C2 from the decoys.
 
 ## 4. Detection
 
@@ -101,6 +117,26 @@ The script is one 522 KB line: a custom bytecode interpreter driven by coroutine
   - the folder `Documents\wzxXqnX\`;
   - the files `XnqXxzw`, `XnqXxzw.vbs` and `wzxXqnX.mui`;
   - any process outside `Program Files` loading `lua51.dll`.
+
+## 5. Earlier reporting and what changed
+
+Morphisec published the same chain on 2026-11-01: [From Business Emails to XLoader: An Order Lure That Led to In-Memory Injection](https://www.morphisec.com/blog/from-business-emails-to-xloader-an-order-lure-that-led-to-in-memory-injection/). Several parts are identical:
+- the Lua FFI loader, including the AMSI routine and the same twelve `ntdll` functions overwritten with `ret`;
+- the `.mui` marker and the VBS launcher;
+- a packed PE with one `.text` section and its entry point at RVA `0x26F0`, which decrypts the XLoader core in memory.
+
+The December build differs in these points:
+
+| | Morphisec, 2026-11-01 | This sample, 2026-12-09 |
+|---|---|---|
+| Lures | Greek and Slovenian order emails | Spanish purchase-order email to a Mexican business |
+| Sending infrastructure | a delivery relay on a Plesk host; ownership of the sending account not established | domain registered by the attacker on 2026-11-18, own mail server on LeaseWeb, SPF and DMARC pass |
+| How the runtime arrives | the JScript decodes the LuaJIT executable and the Lua file directly | the JScript decodes a CAB and unpacks it with `expand.exe`; the CAB adds `lua51.dll` |
+| Persistence | scheduled task every 10 minutes, created with `schtasks` | Run value whose name starts with NUL, written with `NtSetValueKey` |
+| `.mui` marker | the first-run JScript does not create it | the JScript creates it, but in `Documents\` while the loader looks in `Documents\wzxXqnX\` |
+| Injection hosts | 12, starting with `cleanmgr.exe`, `clip.exe` and `TSTheme.exe` | 12 different ones, starting with `at.exe`, `ARP.EXE` and `wiaacmgr.exe` |
+
+The author seems to have tried to fix the missing marker and placed it in the wrong folder. The persistence change hides the entry from Regedit and from scheduled-task listings. Sigma rules for scheduled tasks named like the dropped executable will not see this build; the rules in this repo look at the CAB unpacking and at `lua51.dll` instead.
 
 ## IOCs
 
