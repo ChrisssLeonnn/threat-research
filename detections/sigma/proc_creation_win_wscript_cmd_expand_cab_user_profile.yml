@@ -1,0 +1,39 @@
+title: Script Host Spawning Cmd to Expand a CAB Into the User Profile
+id: 4c3b1b91-141f-44b6-8f66-772a8b1df434
+status: experimental
+description: |
+    Detects cmd.exe started by wscript.exe or cscript.exe to run expand.exe on a .cab file in the user profile.
+    Seen in Spanish purchase-order malspam against Mexican SMBs (Dec 2026): a JScript dropper writes a CAB to
+    the Documents folder and unpacks a renamed LuaJIT runtime and an obfuscated Lua loader next to it.
+references:
+    - https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-purchase-order-js-cab-luajit-formbook-mexico
+author: Christopher Leon
+date: 2026-12-10
+tags:
+    - attack.execution
+    - attack.t1059.007
+    - attack.t1059.003
+    - attack.stealth
+    - attack.t1140
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_parent:
+        ParentImage|endswith:
+            - '\wscript.exe'
+            - '\cscript.exe'
+    selection_cmd:
+        Image|endswith: '\cmd.exe'
+        CommandLine|contains|all:
+            - 'expand'
+            - '.cab'
+    selection_path:
+        CommandLine|contains:
+            - '\Users\'
+            - '%USERPROFILE%'
+            - '%APPDATA%'
+    condition: all of selection_*
+falsepositives:
+    - Legacy logon scripts that unpack CAB files into user folders
+level: high

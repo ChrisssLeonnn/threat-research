@@ -6,6 +6,7 @@ Malware and phishing analyses of real attacks against small businesses in Mexico
 
 | Date | Report | Family / technique |
 |---|---|---|
+| 2026-12 | [Purchase-order lure → padded JScript → reversed-base64 CAB → LuaJIT loader](2026-12-purchase-order-js-cab-luajit-formbook-mexico/) | FormBook · LuaJIT FFI loader · hidden Run value · ETW patching |
 | 2026-12 | [One stolen hotel mailbox, four lures in eight days](2026-12-stolen-mailbox-xworm-agent-tesla-mexico/) | XWorm · Agent Tesla · campaign tracking · RAR5 under other extensions |
 | 2026-11 | ["Comprobante de pago" lure → RAR5 named .lzh → double-extension JS → PowerShell](2026-11-xworm-js-payment-receipt-mexico/) | XWorm · JS dropper · shared C2 network |
 | 2026-11 | [Spanish RFQ malspam → VB.NET loader → .NET Reactor → pixel-encoded payload](2026-11-agent-tesla-rfq-mexico/) | XWorm (first published as Agent Tesla) · bitmap steganography · process hollowing |

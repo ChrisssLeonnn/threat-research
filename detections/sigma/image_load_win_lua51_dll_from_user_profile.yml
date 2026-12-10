@@ -1,0 +1,37 @@
+title: LuaJIT Runtime Loaded From a User Profile Folder
+id: 130cf78a-73ac-4011-90f5-d09fc9c54cc2
+status: experimental
+description: |
+    Detects a process in a user-writable folder loading lua51.dll. Malware droppers ship a renamed luajit.exe with
+    lua51.dll and an obfuscated Lua script that uses the FFI to call Windows APIs, patch ETW and map an embedded PE
+    in memory. Seen in Spanish purchase-order malspam against Mexican SMBs (Dec 2026), where the files sat in
+    Documents\<random>\.
+references:
+    - https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-purchase-order-js-cab-luajit-formbook-mexico
+author: Christopher Leon
+date: 2026-12-10
+tags:
+    - attack.execution
+    - attack.t1059.011
+    - attack.stealth
+    - attack.t1620
+logsource:
+    category: image_load
+    product: windows
+detection:
+    selection:
+        ImageLoaded|endswith: '\lua51.dll'
+        Image|contains:
+            - '\Documents\'
+            - '\Downloads\'
+            - '\Desktop\'
+            - '\AppData\Local\Temp\'
+            - '\Users\Public\'
+    filter_main_program_files:
+        Image|contains:
+            - ':\Program Files\'
+            - ':\Program Files (x86)\'
+    condition: selection and not 1 of filter_main_*
+falsepositives:
+    - Portable games or tools with an embedded LuaJIT that run from Downloads or Desktop
+level: medium
