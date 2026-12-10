@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--10467561-991a-5a1f-8374-5da207fd5406",
+ "id": "bundle--07c8cb76-8214-556a-8035-4e16ce159309",
  "objects": [
   {
    "type": "identity",
@@ -1915,6 +1915,167 @@
    "relationship_type": "indicates",
    "source_ref": "indicator--ba88d9b8-4cce-5a30-a2e8-7a2954905d7d",
    "target_ref": "malware--d6bea3ed-62b4-5ca5-863c-cdbd80b36db6",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5a2397a0-d5f6-5841-9ba1-96c8e534891a",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "name": "email: reservaciones@tony.mx",
+   "description": "sender address (may be spoofed)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'reservaciones@tony.mx']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T06:41:07.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e5cebef8-1c1b-5d64-ab2a-b45126a668f4",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "name": "email-subject: Confirmación de pago y aviso de remesa",
+   "description": "email subject",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-message:subject = 'Confirmación de pago y aviso de remesa']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T06:41:07.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--07271c97-b84f-59f6-b260-fddf480fb351",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "name": "ipv4: 189.189.192.41",
+   "description": "SMTP client / origin IP",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '189.189.192.41']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T06:41:07.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c808a589-d522-54ff-aec7-eb1a93beb984",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "name": "md5: 13eb26192545e8b22510eac97da7b713",
+   "description": "malicious attachment (rar)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.MD5 = '13eb26192545e8b22510eac97da7b713']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T06:41:07.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ca79c3a9-ee1c-5f0e-b483-55f519ea8e7a",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "name": "md5: 4ab93add034621ef9879b3d8fd6588a7",
+   "description": "malicious attachment (pe)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.MD5 = '4ab93add034621ef9879b3d8fd6588a7']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T06:41:07.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cf11f728-2792-5267-a6f7-03ef5839b6de",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "name": "sha256: 178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb",
+   "description": "malicious attachment (pe): Confirmación de pago y aviso de remesa.exe",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T06:41:07.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d19c3f12-6f70-5ac6-b5d3-4a9f7ac406b1",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "name": "sha256: 1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f",
+   "description": "malicious attachment (rar): Confirmación de pago y aviso de remesa.uu",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[file:hashes.'SHA-256' = '1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T06:41:07.000Z",
+   "labels": [
+    "virus",
+    "unknown"
+   ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
