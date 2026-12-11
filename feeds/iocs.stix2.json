@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--07c8cb76-8214-556a-8035-4e16ce159309",
+ "id": "bundle--414d50c5-bade-5645-8786-8bf89ec79ff6",
  "objects": [
   {
    "type": "identity",
@@ -1936,8 +1936,21 @@
    "valid_from": "2026-12-10T06:41:07.000Z",
    "labels": [
     "virus",
-    "unknown"
+    "win.agent_tesla"
    ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--43f70dfd-2b49-5c9d-bfa0-f7218599e57d",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--5a2397a0-d5f6-5841-9ba1-96c8e534891a",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -1959,8 +1972,21 @@
    "valid_from": "2026-12-10T06:41:07.000Z",
    "labels": [
     "virus",
-    "unknown"
+    "win.agent_tesla"
    ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--7129433d-5337-5456-aebe-a352d21702da",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--e5cebef8-1c1b-5d64-ab2a-b45126a668f4",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -1982,8 +2008,21 @@
    "valid_from": "2026-12-10T06:41:07.000Z",
    "labels": [
     "virus",
-    "unknown"
+    "win.agent_tesla"
    ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--fedfdd43-b6dd-52fb-af91-5138cbb1f42c",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--07271c97-b84f-59f6-b260-fddf480fb351",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -2005,8 +2044,21 @@
    "valid_from": "2026-12-10T06:41:07.000Z",
    "labels": [
     "virus",
-    "unknown"
+    "win.agent_tesla"
    ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--999338b4-611e-5cd1-b98b-3617a212d80f",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c808a589-d522-54ff-aec7-eb1a93beb984",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -2028,8 +2080,21 @@
    "valid_from": "2026-12-10T06:41:07.000Z",
    "labels": [
     "virus",
-    "unknown"
+    "win.agent_tesla"
    ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f6c8bb98-d8e0-5ea3-8a48-b482347b23b6",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--ca79c3a9-ee1c-5f0e-b483-55f519ea8e7a",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -2051,8 +2116,21 @@
    "valid_from": "2026-12-10T06:41:07.000Z",
    "labels": [
     "virus",
-    "unknown"
+    "win.agent_tesla"
    ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--6ec03975-ccdd-5891-a777-c49520a501b9",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--cf11f728-2792-5267-a6f7-03ef5839b6de",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]
@@ -2074,8 +2152,21 @@
    "valid_from": "2026-12-10T06:41:07.000Z",
    "labels": [
     "virus",
-    "unknown"
+    "win.agent_tesla"
    ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--bdb23989-6cbf-5dad-9c4d-92e575e41314",
+   "created": "2026-12-10T06:41:07.000Z",
+   "modified": "2026-12-10T06:41:07.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--d19c3f12-6f70-5ac6-b5d3-4a9f7ac406b1",
+   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

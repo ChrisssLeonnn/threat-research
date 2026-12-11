@@ -539,7 +539,7 @@
    "type": "email",
    "value": "reservaciones@tony.mx",
    "role": "sender address (may be spoofed)",
-   "family": "unknown",
+   "family": "win.agent_tesla",
    "category": "virus",
    "reference": "",
    "incident": "20261210-064107-684cb4cc"
@@ -549,7 +549,7 @@
    "type": "email-subject",
    "value": "Confirmación de pago y aviso de remesa",
    "role": "email subject",
-   "family": "unknown",
+   "family": "win.agent_tesla",
    "category": "virus",
    "reference": "",
    "incident": "20261210-064107-684cb4cc"
@@ -559,7 +559,7 @@
    "type": "ipv4",
    "value": "189.189.192.41",
    "role": "SMTP client / origin IP",
-   "family": "unknown",
+   "family": "win.agent_tesla",
    "category": "virus",
    "reference": "",
    "incident": "20261210-064107-684cb4cc"
@@ -569,7 +569,7 @@
    "type": "md5",
    "value": "13eb26192545e8b22510eac97da7b713",
    "role": "malicious attachment (rar)",
-   "family": "unknown",
+   "family": "win.agent_tesla",
    "category": "virus",
    "reference": "https://bazaar.abuse.ch/sample/1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f/",
    "incident": "20261210-064107-684cb4cc"
@@ -579,7 +579,7 @@
    "type": "md5",
    "value": "4ab93add034621ef9879b3d8fd6588a7",
    "role": "malicious attachment (pe)",
-   "family": "unknown",
+   "family": "win.agent_tesla",
    "category": "virus",
    "reference": "https://bazaar.abuse.ch/sample/178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb/",
    "incident": "20261210-064107-684cb4cc"
@@ -589,7 +589,7 @@
    "type": "sha256",
    "value": "178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb",
    "role": "malicious attachment (pe): Confirmación de pago y aviso de remesa.exe",
-   "family": "unknown",
+   "family": "win.agent_tesla",
    "category": "virus",
    "reference": "https://bazaar.abuse.ch/sample/178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb/",
    "incident": "20261210-064107-684cb4cc"
@@ -599,7 +599,7 @@
    "type": "sha256",
    "value": "1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f",
    "role": "malicious attachment (rar): Confirmación de pago y aviso de remesa.uu",
-   "family": "unknown",
+   "family": "win.agent_tesla",
    "category": "virus",
    "reference": "https://bazaar.abuse.ch/sample/1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f/",
    "incident": "20261210-064107-684cb4cc"
