@@ -59,3 +59,7 @@ first_seen,type,value,role,family,category,reference,incident
 2026-12-10T06:41:07Z,md5,4ab93add034621ef9879b3d8fd6588a7,malicious attachment (pe),win.agent_tesla,virus,https://bazaar.abuse.ch/sample/178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb/,20261210-064107-684cb4cc
 2026-12-10T06:41:07Z,sha256,178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb,malicious attachment (pe): Confirmación de pago y aviso de remesa.exe,win.agent_tesla,virus,https://bazaar.abuse.ch/sample/178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb/,20261210-064107-684cb4cc
 2026-12-10T06:41:07Z,sha256,1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f,malicious attachment (rar): Confirmación de pago y aviso de remesa.uu,win.agent_tesla,virus,https://bazaar.abuse.ch/sample/1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f/,20261210-064107-684cb4cc
+2026-12-12T05:34:25Z,domain,community-advertising.click,malicious link host,unknown,phishing,,20261212-053425-a12992b9
+2026-12-12T05:34:25Z,email,irulandeiona116@outlook.com,reply-to address (attacker contact),unknown,phishing,,20261212-053425-a12992b9
+2026-12-12T05:34:25Z,email,irulandeiona116_at_outlook.com@salesforce-free-mailsend.com,"sender address (SPF and DMARC pass, so not spoofed)",unknown,phishing,,20261212-053425-a12992b9
+2026-12-12T05:34:25Z,email-subject,Actualizaciones sobre el programa de monetización de Facebook:,email subject,unknown,phishing,,20261212-053425-a12992b9

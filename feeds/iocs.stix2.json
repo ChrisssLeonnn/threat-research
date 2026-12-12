@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--414d50c5-bade-5645-8786-8bf89ec79ff6",
+ "id": "bundle--d3e09d02-cbba-5675-9d60-8eaba3ed576b",
  "objects": [
   {
    "type": "identity",
@@ -2167,6 +2167,98 @@
    "relationship_type": "indicates",
    "source_ref": "indicator--d19c3f12-6f70-5ac6-b5d3-4a9f7ac406b1",
    "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--650e45e8-a627-5c01-b260-0ca247a152e5",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-12T05:34:25.000Z",
+   "modified": "2026-12-12T05:34:25.000Z",
+   "name": "domain: community-advertising.click",
+   "description": "malicious link host",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[domain-name:value = 'community-advertising.click']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T05:34:25.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7de1fe12-8664-51ef-962c-b32e9e8debb0",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-12T05:34:25.000Z",
+   "modified": "2026-12-12T05:34:25.000Z",
+   "name": "email: irulandeiona116@outlook.com",
+   "description": "reply-to address (attacker contact)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'irulandeiona116@outlook.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T05:34:25.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5f2a064c-5fe8-5292-8644-50dc51588478",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-12T05:34:25.000Z",
+   "modified": "2026-12-12T05:34:25.000Z",
+   "name": "email: irulandeiona116_at_outlook.com@salesforce-free-mailsend.com",
+   "description": "sender address (SPF and DMARC pass, so not spoofed)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'irulandeiona116_at_outlook.com@salesforce-free-mailsend.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T05:34:25.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b10922a4-646b-5a89-bd59-5379212d34a2",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-12T05:34:25.000Z",
+   "modified": "2026-12-12T05:34:25.000Z",
+   "name": "email-subject: Actualizaciones sobre el programa de monetización de Facebook:",
+   "description": "email subject",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-message:subject = 'Actualizaciones sobre el programa de monetización de Facebook:']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-12T05:34:25.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
    ]

@@ -2,7 +2,7 @@
  "source": "Christopher Leon — github.com/ChrisssLeonnn/threat-research",
  "tlp": "CLEAR",
  "license": "CC0-1.0",
- "count": 60,
+ "count": 64,
  "indicators": [
   {
    "first_seen": "2026-11-26T23:11:00Z",
@@ -603,6 +603,46 @@
    "category": "virus",
    "reference": "https://bazaar.abuse.ch/sample/1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f/",
    "incident": "20261210-064107-684cb4cc"
+  },
+  {
+   "first_seen": "2026-12-12T05:34:25Z",
+   "type": "domain",
+   "value": "community-advertising.click",
+   "role": "malicious link host",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "",
+   "incident": "20261212-053425-a12992b9"
+  },
+  {
+   "first_seen": "2026-12-12T05:34:25Z",
+   "type": "email",
+   "value": "irulandeiona116@outlook.com",
+   "role": "reply-to address (attacker contact)",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "",
+   "incident": "20261212-053425-a12992b9"
+  },
+  {
+   "first_seen": "2026-12-12T05:34:25Z",
+   "type": "email",
+   "value": "irulandeiona116_at_outlook.com@salesforce-free-mailsend.com",
+   "role": "sender address (SPF and DMARC pass, so not spoofed)",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "",
+   "incident": "20261212-053425-a12992b9"
+  },
+  {
+   "first_seen": "2026-12-12T05:34:25Z",
+   "type": "email-subject",
+   "value": "Actualizaciones sobre el programa de monetización de Facebook:",
+   "role": "email subject",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "",
+   "incident": "20261212-053425-a12992b9"
   }
  ]
 }
