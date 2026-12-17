@@ -2,7 +2,7 @@
  "source": "Christopher Leon — github.com/ChrisssLeonnn/threat-research",
  "tlp": "CLEAR",
  "license": "CC0-1.0",
- "count": 64,
+ "count": 68,
  "indicators": [
   {
    "first_seen": "2026-11-26T23:11:00Z",
@@ -643,6 +643,46 @@
    "category": "phishing",
    "reference": "",
    "incident": "20261212-053425-a12992b9"
+  },
+  {
+   "first_seen": "2026-12-16T19:54:34Z",
+   "type": "domain",
+   "value": "rebrand.ly",
+   "role": "malicious link host",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "",
+   "incident": "20261216-195434-6987108e"
+  },
+  {
+   "first_seen": "2026-12-16T19:54:34Z",
+   "type": "email",
+   "value": "malaiphon.ph@ovec.moe.go.th",
+   "role": "sender address (may be spoofed)",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "",
+   "incident": "20261216-195434-6987108e"
+  },
+  {
+   "first_seen": "2026-12-16T19:54:34Z",
+   "type": "email-subject",
+   "value": " META VERIFIED – Conoce los requisitos para usar el servicio Meta Verified ✅ ",
+   "role": "email subject",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "",
+   "incident": "20261216-195434-6987108e"
+  },
+  {
+   "first_seen": "2026-12-16T19:54:34Z",
+   "type": "ipv4",
+   "value": "74.125.227.132",
+   "role": "SMTP client / origin IP",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "",
+   "incident": "20261216-195434-6987108e"
   }
  ]
 }

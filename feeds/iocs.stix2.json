@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--d3e09d02-cbba-5675-9d60-8eaba3ed576b",
+ "id": "bundle--025d6b2a-9cea-53ab-9d5f-d71fa0f39785",
  "objects": [
   {
    "type": "identity",
@@ -2255,6 +2255,98 @@
    "pattern": "[email-message:subject = 'Actualizaciones sobre el programa de monetización de Facebook:']",
    "pattern_type": "stix",
    "valid_from": "2026-12-12T05:34:25.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d4fe63ba-a96f-590b-b8a1-cbbac692e276",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-16T19:54:34.000Z",
+   "modified": "2026-12-16T19:54:34.000Z",
+   "name": "domain: rebrand.ly",
+   "description": "malicious link host",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[domain-name:value = 'rebrand.ly']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T19:54:34.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--93c13d30-b085-51be-b4d3-c92d11e000f8",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-16T19:54:34.000Z",
+   "modified": "2026-12-16T19:54:34.000Z",
+   "name": "email: malaiphon.ph@ovec.moe.go.th",
+   "description": "sender address (may be spoofed)",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'malaiphon.ph@ovec.moe.go.th']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T19:54:34.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a2728f47-c180-55f8-81c7-c76ec273588a",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-16T19:54:34.000Z",
+   "modified": "2026-12-16T19:54:34.000Z",
+   "name": "email-subject:  META VERIFIED – Conoce los requisitos para usar el servicio Meta Verified ✅ ",
+   "description": "email subject",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-message:subject = ' META VERIFIED – Conoce los requisitos para usar el servicio Meta Verified ✅ ']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T19:54:34.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--54fcb8c9-9242-5cc1-b5a0-32cbd782a972",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-16T19:54:34.000Z",
+   "modified": "2026-12-16T19:54:34.000Z",
+   "name": "ipv4: 74.125.227.132",
+   "description": "SMTP client / origin IP",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '74.125.227.132']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T19:54:34.000Z",
    "labels": [
     "phishing",
     "unknown"

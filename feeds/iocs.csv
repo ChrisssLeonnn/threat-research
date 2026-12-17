@@ -63,3 +63,7 @@ first_seen,type,value,role,family,category,reference,incident
 2026-12-12T05:34:25Z,email,irulandeiona116@outlook.com,reply-to address (attacker contact),unknown,phishing,,20261212-053425-a12992b9
 2026-12-12T05:34:25Z,email,irulandeiona116_at_outlook.com@salesforce-free-mailsend.com,"sender address (SPF and DMARC pass, so not spoofed)",unknown,phishing,,20261212-053425-a12992b9
 2026-12-12T05:34:25Z,email-subject,Actualizaciones sobre el programa de monetización de Facebook:,email subject,unknown,phishing,,20261212-053425-a12992b9
+2026-12-16T19:54:34Z,domain,rebrand.ly,malicious link host,unknown,phishing,,20261216-195434-6987108e
+2026-12-16T19:54:34Z,email,malaiphon.ph@ovec.moe.go.th,sender address (may be spoofed),unknown,phishing,,20261216-195434-6987108e
+2026-12-16T19:54:34Z,email-subject, META VERIFIED – Conoce los requisitos para usar el servicio Meta Verified ✅ ,email subject,unknown,phishing,,20261216-195434-6987108e
+2026-12-16T19:54:34Z,ipv4,74.125.227.132,SMTP client / origin IP,unknown,phishing,,20261216-195434-6987108e
