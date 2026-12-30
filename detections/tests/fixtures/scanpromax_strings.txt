@@ -1,0 +1,7 @@
+SYNTHETIC FIXTURE - strings only, not working code
+SCAN PROMAX
+Đang chờ...
+Password 1: Password 2: 2FA 1: 2FA 3:
+tg_token tg_chat_id
+https://api.telegram.org/botEXAMPLE/sendMessage
+https://api.telegram.org/botEXAMPLE/editMessageText

@@ -1,3 +1,7 @@
+/*
+    The script is mostly padding: thousands of \u2655 (chess queen) escapes removed at run time with split().join().
+    Counting the padding (#pad > 1000) is what separates it from normal JavaScript that merely contains the character.
+*/
 rule JS_Dropper_QueenPadding_ReversedB64_CAB_Dec2026
 {
     meta:

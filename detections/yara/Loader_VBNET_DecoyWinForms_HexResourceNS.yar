@@ -1,3 +1,8 @@
+/*
+    Hunting rule for the builder, not for one build.
+    $hexns is the trait both builds share: a resource set named with 14 hex digits. The menu names ($ui*) come from
+    the decoy WinForms scaffold, and late binding ($lb*) hides the loader calls from static import analysis.
+*/
 rule Loader_VBNET_DecoyWinForms_HexResourceNS_Dec2026
 {
     meta:

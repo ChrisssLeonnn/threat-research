@@ -1,9 +1,14 @@
+/*
+    Stage 1 of the Spanish RFQ malspam of 26 Nov 2026.
+    $xormz is an MZ header with every 9th byte XORed with 0xEB: 4D^EB=A6 at offset 0 and 00^EB=EB at offset 9.
+    The decoy strings belong to this build; for other builds use Loader_VBNET_DecoyWinForms_HexResourceNS.
+*/
 rule Loader_VBNET_Adisalix_XOR9_Nov2026
 {
     meta:
         author = "Christopher Leon"
         date = "2026-11-27"
-        description = "VB.NET decoy loader (soap-making app) carrying a .NET Reactor stage-2 DLL in a .grn resource XORed with 0xEB every 9th byte; seen delivering Agent Tesla via Spanish RFQ malspam"
+        description = "VB.NET decoy loader (soap-making app) carrying a .NET Reactor stage-2 DLL in a .grn resource XORed with 0xEB every 9th byte; seen delivering XWorm via Spanish RFQ malspam (first published as Agent Tesla)"
         yarahub_uuid = "f337bf14-8305-46e6-9a12-e5b3f44f8dc5"
         yarahub_license = "CC0 1.0"
         yarahub_rule_matching_tlp = "TLP:WHITE"

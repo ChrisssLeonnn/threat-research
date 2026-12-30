@@ -3,7 +3,7 @@ id: ce897e28-0c72-4d06-9346-55abcbc8ee54
 status: experimental
 description: |
     Detects RegAsm.exe started by a process whose image lives in a user-writable folder (Downloads, Desktop, Temp, AppData, Public).
-    .NET loaders use this to hollow RegAsm.exe and run Agent Tesla. Seen in the November 2026 Spanish "RFQ" malspam campaign
+    .NET loaders use this to hollow RegAsm.exe and run XWorm or Agent Tesla. Seen in the November 2026 Spanish "RFQ" malspam campaign
     against Mexican SMBs (stage 1 Adisalix.exe -> RegAsm.exe).
 references:
     - https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico

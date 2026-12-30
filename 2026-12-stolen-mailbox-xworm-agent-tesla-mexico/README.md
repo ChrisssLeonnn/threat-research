@@ -4,6 +4,8 @@
 
 Follow-up to [the Spanish "RFQ" malspam of 26 Nov](../2026-11-agent-tesla-rfq-mexico/). The mailbox behind that message kept sending. This report follows the whole run and corrects the family I gave the first sample.
 
+> **Update, 2026-12-30.** The same mailbox sent a fifth lure on 10 December, from a new address. See [section 7](#7-update-a-fifth-mail-on-10-december). The text below stands as published on 3 December.
+
 ## TL;DR
 
 - **One sender, four mails.** From 26 Nov to 3 Dec 2026 a small business in Mexico received four Spanish quotation lures. All four were submitted through the same stolen mailbox, `gm.ssh1@ghi-hotels[.]net`, from the same Telmex broadband address in Mexico, `189.232.124[.]16`. Each one spoofed a different From domain.
@@ -112,6 +114,23 @@ I read this as one operator, or one XWorm hosting cluster, served by several del
 | 2026-11-27 | Abuse report with full headers sent to the relay's hosting provider; receipt acknowledged the same day |
 | 2026-11-29 | Mail 2 (Agent Tesla) from the same mailbox |
 | 2026-12-03 | Mails 3 and 4 (Agent Tesla) from the same mailbox, one hour apart |
+
+## 7. Update: a fifth mail on 10 December
+
+| Field | Value |
+|---|---|
+| Received (UTC) | 2026-12-10 06:40:30, spam folder; quarantined 52 seconds later |
+| Subject | `Confirmación de pago y aviso de remesa` |
+| Spoofed From | `reservaciones@tony[.]mx` (domain owner not involved; SPF and DMARC fail) |
+| Authenticated sender | the same: `vps100075.inmotionhosting[.]com: gm.ssh1@ghi-hotels[.]net` |
+| SMTP client | **new**: `189.189.192[.]41`, again a Telmex address |
+| Attachment | `Confirmación de pago y aviso de remesa.uu`, a RAR archive, 171,705 B |
+| Inside | `Confirmación de pago y aviso de remesa.exe`, 733,184 B, sha256 `178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb` |
+| Payload | Agent Tesla |
+
+- **What changed:** the client address, so the "one fixed line" reading in section 2 no longer holds, and the wrapper. This executable is native **Visual Basic 6**, not .NET, so neither VB.NET loader rule covers it.
+- **What did not:** the mailbox, the relay, and a RAR archive under another extension. The two gateway checks below stop this mail as well.
+- The family comes from a public [ANY.RUN task](https://app.any.run/tasks/9f5e9675-201c-46ed-a510-c2f1b3feb592): WMI, `InstallUtil.exe` as host for a .NET payload, an external IP check through `ip-api.com`, and SMTP exfiltration. I did not unpack it, and the receiving mailbox is unknown.
 
 ## Detection
 

@@ -1,0 +1,13 @@
+type,value,role,first_seen_utc
+domain,community-advertising[.]click,SCAN PROMAX landing host (registered 2026-10-15 at NameSilo),2026-12-10
+url,hxxps://community-advertising[.]click/creators/content-monetization/,landing page,2026-12-10
+email,irulandeiona116@outlook[.]com,Reply-To and owner of the free Salesforce org,2026-12-10
+email,irulandeiona116_at_outlook[.]com@salesforce-free-mailsend[.]com,rewritten From address (relay is legitimate and shared),2026-12-10
+sha256,7312635bf80e1f166201009c8fc1e28adb8f46718cd47f703522b30a94888290,SCAN PROMAX JavaScript bundle (index-CKtLD7r2.js),2026-12-10
+sha256,70b3a3ea7edfef083bec6915fd651422056e93f00aca41923d5bf2be4e8a8493,landing page HTML,2026-12-10
+telegram-bot-id,8873076680,exfiltration bot (token withheld),2026-12-10
+telegram-chat-id,-5465712982,exfiltration chat,2026-12-10
+subject,Actualizaciones sobre el programa de monetización de Facebook:,email subject,2026-12-10
+email,malaiphon.ph@ovec.moe.go[.]th,compromised mailbox that sent the Meta Verified lure (owner is a victim),2026-12-16
+url,hxxps://rebrand[.]ly/Мета,short link of the Meta Verified lure; block the full URL and not the shortener,2026-12-16
+ip,2405:4802:496b:2c70:2dc2:fc59:fbc6:e50a,client that submitted the Meta Verified lure (dynamic address),2026-12-16

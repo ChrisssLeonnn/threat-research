@@ -1,0 +1,11 @@
+{
+  "shopify_freemail_reply_lure.eml": ["EML_Shopify_DisplayName_Freemail_Dec2026", "EML_Shopify_ReplyOnly_Lure_ES_Dec2026"],
+  "shopify_freemail_folded_crlf.eml": ["EML_Shopify_DisplayName_Freemail_Dec2026"],
+  "shopify_real_domain_negative.eml": [],
+  "shopify_quoted_in_forward_negative.eml": [],
+  "salesforce_free_relay.eml": ["EML_Salesforce_FreeOrg_Relay_Freemail_Dec2026"],
+  "scanpromax_strings.txt": ["PhishKit_ScanPromax_Meta_Telegram_JS_Dec2026"],
+  "telegram_bot_negative.js": [],
+  "meta_creators_landing.html": ["Phish_Landing_MetaForCreators_Monetization_HTML_Dec2026"],
+  "meta_creators_article_negative.html": []
+}

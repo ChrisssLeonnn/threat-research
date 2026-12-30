@@ -1,3 +1,8 @@
+/*
+    The PDF is encrypted, so its URL cannot be read; the rule looks at what stays in clear text:
+    AES encryption, exactly one page and exactly one link, in a very small file.
+    "/Type /Page" also appears inside "/Type /Pages", hence the [^s] in $page.
+*/
 rule PDF_Encrypted_Invoice_Lure_Hidden_Link
 {
     meta:

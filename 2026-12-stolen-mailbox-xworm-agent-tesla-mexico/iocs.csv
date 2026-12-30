@@ -22,3 +22,9 @@ email,ccanosa@uta[.]org[.]ar,spoofed From address of mail 4 (domain owner not in
 subject,Solicitud de nuevos pedidos de venta y presupuestos,email subject of mail 2,2026-11-29
 subject,"¿Podría , por favor, proporcionar lo que se adjunta de inmediato?",email subject of mail 3,2026-12-03
 subject,OFERTA URGENTE POR EL MATERIAL QUE SE ADJUNTA.,email subject of mail 4,2026-12-03
+ip,189.189.192[.]41,SMTP submission client of mail 5 (Telmex broadband MX),2026-12-10
+sha256,1e57d0e0a37a00e6fe243f55bc1a474fee4f4f509cec0398aba23c2dfb66081f,mail 5 RAR attachment disguised as .uu,2026-12-10
+sha256,178018527d13704c85080673eba00003fab303f6ec2f8adaee97fb11e60469bb,mail 5 Visual Basic 6 executable -> Agent Tesla,2026-12-10
+md5,4ab93add034621ef9879b3d8fd6588a7,mail 5 Visual Basic 6 executable -> Agent Tesla,2026-12-10
+email,reservaciones@tony[.]mx,spoofed From address of mail 5 (domain owner not involved),2026-12-10
+subject,Confirmación de pago y aviso de remesa,email subject of mail 5,2026-12-10
