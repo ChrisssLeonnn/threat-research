@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--025d6b2a-9cea-53ab-9d5f-d71fa0f39785",
+ "id": "bundle--e0d9a151-a9ac-59a7-a343-16672dca8caa",
  "objects": [
   {
    "type": "identity",
@@ -42,42 +42,6 @@
    "modified": "2026-11-26T23:11:00.000Z",
    "relationship_type": "indicates",
    "source_ref": "indicator--531d7198-3770-5cef-aecd-8e655027fbb8",
-   "target_ref": "malware--e967d1c6-5b2f-5259-87c8-ee3999aa8d4d",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--0ee1ba66-7f1e-5116-b7f0-bd8000ad95b2",
-   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
-   "created": "2026-11-26T23:11:00.000Z",
-   "modified": "2026-11-26T23:11:00.000Z",
-   "name": "email: asisplaza@rmadmon.com",
-   "description": "spoofed From address (domain owner not involved)",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[email-addr:value = 'asisplaza@rmadmon.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-26T23:11:00.000Z",
-   "labels": [
-    "virus",
-    "win.xworm"
-   ],
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "spec_version": "2.1",
-   "id": "relationship--2af6947b-e6c4-5167-8fbf-b9daf45c76e6",
-   "created": "2026-11-26T23:11:00.000Z",
-   "modified": "2026-11-26T23:11:00.000Z",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--0ee1ba66-7f1e-5116-b7f0-bd8000ad95b2",
    "target_ref": "malware--e967d1c6-5b2f-5259-87c8-ee3999aa8d4d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -734,42 +698,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--deaf30b7-d6a6-5558-8d13-5c869316462b",
-   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
-   "created": "2026-11-29T20:45:07.000Z",
-   "modified": "2026-11-29T20:45:07.000Z",
-   "name": "email: iprutsky@cmusa.com.pe",
-   "description": "sender address (may be spoofed)",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[email-addr:value = 'iprutsky@cmusa.com.pe']",
-   "pattern_type": "stix",
-   "valid_from": "2026-11-29T20:45:07.000Z",
-   "labels": [
-    "virus",
-    "win.agent_tesla"
-   ],
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "spec_version": "2.1",
-   "id": "relationship--f942c331-68d4-555f-8533-3766b32e2099",
-   "created": "2026-11-29T20:45:07.000Z",
-   "modified": "2026-11-29T20:45:07.000Z",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--deaf30b7-d6a6-5558-8d13-5c869316462b",
-   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--6ec2a2f0-2a30-5c6c-80ca-e5b9ae234411",
    "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
    "created": "2026-11-29T20:45:07.000Z",
@@ -986,42 +914,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--1cd58203-5d1f-54f9-a7a7-186463c59d37",
-   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
-   "created": "2026-12-03T15:45:06.000Z",
-   "modified": "2026-12-03T15:45:06.000Z",
-   "name": "email: administracion@oktomx.com",
-   "description": "sender address (may be spoofed)",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[email-addr:value = 'administracion@oktomx.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-03T15:45:06.000Z",
-   "labels": [
-    "virus",
-    "win.agent_tesla"
-   ],
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "spec_version": "2.1",
-   "id": "relationship--64f26b8a-f9c4-5f0e-bbbb-89b865e4f876",
-   "created": "2026-12-03T15:45:06.000Z",
-   "modified": "2026-12-03T15:45:06.000Z",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--1cd58203-5d1f-54f9-a7a7-186463c59d37",
-   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--1d79306d-c245-54f9-a5cd-21ae1e2b2238",
    "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
    "created": "2026-12-03T15:45:06.000Z",
@@ -1194,42 +1086,6 @@
    "modified": "2026-12-03T15:45:06.000Z",
    "relationship_type": "indicates",
    "source_ref": "indicator--123116b9-a9d8-5f31-b047-66791f5b62ac",
-   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--0fd4699c-c63c-5f91-98db-c77e44ec9e09",
-   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
-   "created": "2026-12-03T16:50:07.000Z",
-   "modified": "2026-12-03T16:50:07.000Z",
-   "name": "email: ccanosa@uta.org.ar",
-   "description": "sender address (may be spoofed)",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[email-addr:value = 'ccanosa@uta.org.ar']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-03T16:50:07.000Z",
-   "labels": [
-    "virus",
-    "win.agent_tesla"
-   ],
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "spec_version": "2.1",
-   "id": "relationship--1b7ab96e-5a18-5b8b-b0b2-a867bf318e37",
-   "created": "2026-12-03T16:50:07.000Z",
-   "modified": "2026-12-03T16:50:07.000Z",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--0fd4699c-c63c-5f91-98db-c77e44ec9e09",
    "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
    "object_marking_refs": [
     "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
@@ -1922,42 +1778,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--5a2397a0-d5f6-5841-9ba1-96c8e534891a",
-   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
-   "created": "2026-12-10T06:41:07.000Z",
-   "modified": "2026-12-10T06:41:07.000Z",
-   "name": "email: reservaciones@tony.mx",
-   "description": "sender address (may be spoofed)",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[email-addr:value = 'reservaciones@tony.mx']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-10T06:41:07.000Z",
-   "labels": [
-    "virus",
-    "win.agent_tesla"
-   ],
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "relationship",
-   "spec_version": "2.1",
-   "id": "relationship--43f70dfd-2b49-5c9d-bfa0-f7218599e57d",
-   "created": "2026-12-10T06:41:07.000Z",
-   "modified": "2026-12-10T06:41:07.000Z",
-   "relationship_type": "indicates",
-   "source_ref": "indicator--5a2397a0-d5f6-5841-9ba1-96c8e534891a",
-   "target_ref": "malware--c7a78ca8-63cf-5f63-b409-2ea3059b833d",
-   "object_marking_refs": [
-    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
-   ]
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--e5cebef8-1c1b-5d64-ab2a-b45126a668f4",
    "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
    "created": "2026-12-10T06:41:07.000Z",
@@ -2179,7 +1999,7 @@
    "created": "2026-12-12T05:34:25.000Z",
    "modified": "2026-12-12T05:34:25.000Z",
    "name": "domain: community-advertising.click",
-   "description": "malicious link host",
+   "description": "SCAN PROMAX phishing kit landing host",
    "indicator_types": [
     "malicious-activity"
    ],
@@ -2202,7 +2022,7 @@
    "created": "2026-12-12T05:34:25.000Z",
    "modified": "2026-12-12T05:34:25.000Z",
    "name": "email: irulandeiona116@outlook.com",
-   "description": "reply-to address (attacker contact)",
+   "description": "reply-to address and owner of the free Salesforce org",
    "indicator_types": [
     "malicious-activity"
    ],
@@ -2266,18 +2086,18 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--d4fe63ba-a96f-590b-b8a1-cbbac692e276",
+   "id": "indicator--156cb710-7607-53ec-af14-32e3039d75a4",
    "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
-   "created": "2026-12-16T19:54:34.000Z",
-   "modified": "2026-12-16T19:54:34.000Z",
-   "name": "domain: rebrand.ly",
-   "description": "malicious link host",
+   "created": "2026-12-12T05:34:25.000Z",
+   "modified": "2026-12-12T05:34:25.000Z",
+   "name": "sha256: 7312635bf80e1f166201009c8fc1e28adb8f46718cd47f703522b30a94888290",
+   "description": "SCAN PROMAX phishing kit JavaScript bundle",
    "indicator_types": [
     "malicious-activity"
    ],
-   "pattern": "[domain-name:value = 'rebrand.ly']",
+   "pattern": "[file:hashes.'SHA-256' = '7312635bf80e1f166201009c8fc1e28adb8f46718cd47f703522b30a94888290']",
    "pattern_type": "stix",
-   "valid_from": "2026-12-16T19:54:34.000Z",
+   "valid_from": "2026-12-12T05:34:25.000Z",
    "labels": [
     "phishing",
     "unknown"
@@ -2294,7 +2114,7 @@
    "created": "2026-12-16T19:54:34.000Z",
    "modified": "2026-12-16T19:54:34.000Z",
    "name": "email: malaiphon.ph@ovec.moe.go.th",
-   "description": "sender address (may be spoofed)",
+   "description": "compromised mailbox used to send (owner is a victim)",
    "indicator_types": [
     "malicious-activity"
    ],
@@ -2335,18 +2155,64 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--54fcb8c9-9242-5cc1-b5a0-32cbd782a972",
+   "id": "indicator--ec5963d8-f26a-5059-b673-6df99c13f020",
    "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
    "created": "2026-12-16T19:54:34.000Z",
    "modified": "2026-12-16T19:54:34.000Z",
-   "name": "ipv4: 74.125.227.132",
-   "description": "SMTP client / origin IP",
+   "name": "url: https://rebrand.ly/Мета",
+   "description": "malicious short link (block the full URL, not the shortener)",
    "indicator_types": [
     "malicious-activity"
    ],
-   "pattern": "[ipv4-addr:value = '74.125.227.132']",
+   "pattern": "[url:value = 'https://rebrand.ly/Мета']",
    "pattern_type": "stix",
    "valid_from": "2026-12-16T19:54:34.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4236f423-f61d-50a1-8046-16cd06c7493a",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-29T16:07:41.000Z",
+   "modified": "2026-12-29T16:07:41.000Z",
+   "name": "email: shopifysupport.ssd@gmail.com",
+   "description": "Gmail account posing as Shopify support",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'shopifysupport.ssd@gmail.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-29T16:07:41.000Z",
+   "labels": [
+    "phishing",
+    "unknown"
+   ],
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f37ca341-c78d-59bb-8d4a-27378345e660",
+   "created_by_ref": "identity--3aebca80-a8dc-5a85-992f-42b6a8112382",
+   "created": "2026-12-30T02:41:17.000Z",
+   "modified": "2026-12-30T02:41:17.000Z",
+   "name": "email: alaricnathancole@gmail.com",
+   "description": "Gmail account posing as Shopify support",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[email-addr:value = 'alaricnathancole@gmail.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-30T02:41:17.000Z",
    "labels": [
     "phishing",
     "unknown"

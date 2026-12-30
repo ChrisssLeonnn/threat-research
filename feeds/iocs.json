@@ -2,7 +2,7 @@
  "source": "Christopher Leon — github.com/ChrisssLeonnn/threat-research",
  "tlp": "CLEAR",
  "license": "CC0-1.0",
- "count": 68,
+ "count": 65,
  "indicators": [
   {
    "first_seen": "2026-11-26T23:11:00Z",
@@ -12,16 +12,6 @@
    "family": "win.xworm",
    "category": "virus",
    "reference": "https://tria.ge/reports/261127-ytyc8aev5p/",
-   "incident": "manual-rfq"
-  },
-  {
-   "first_seen": "2026-11-26T23:11:00Z",
-   "type": "email",
-   "value": "asisplaza@rmadmon.com",
-   "role": "spoofed From address (domain owner not involved)",
-   "family": "win.xworm",
-   "category": "virus",
-   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-11-agent-tesla-rfq-mexico",
    "incident": "manual-rfq"
   },
   {
@@ -206,16 +196,6 @@
   },
   {
    "first_seen": "2026-11-29T20:45:07Z",
-   "type": "email",
-   "value": "iprutsky@cmusa.com.pe",
-   "role": "sender address (may be spoofed)",
-   "family": "win.agent_tesla",
-   "category": "virus",
-   "reference": "",
-   "incident": "20261129-204507-a582b1e6"
-  },
-  {
-   "first_seen": "2026-11-29T20:45:07Z",
    "type": "email-subject",
    "value": "Solicitud de nuevos pedidos de venta y presupuestos",
    "role": "email subject",
@@ -276,16 +256,6 @@
   },
   {
    "first_seen": "2026-12-03T15:45:06Z",
-   "type": "email",
-   "value": "administracion@oktomx.com",
-   "role": "sender address (may be spoofed)",
-   "family": "win.agent_tesla",
-   "category": "virus",
-   "reference": "",
-   "incident": "20261203-154506-95221f35"
-  },
-  {
-   "first_seen": "2026-12-03T15:45:06Z",
    "type": "email-subject",
    "value": "¿Podría , por favor, proporcionar lo que se adjunta de inmediato?",
    "role": "email subject",
@@ -333,16 +303,6 @@
    "category": "virus",
    "reference": "https://bazaar.abuse.ch/sample/e86510ecb5a9daa17fad6beb05f98bf4011ce255343c981f9eaede3831086522/",
    "incident": "20261203-154506-95221f35"
-  },
-  {
-   "first_seen": "2026-12-03T16:50:07Z",
-   "type": "email",
-   "value": "ccanosa@uta.org.ar",
-   "role": "sender address (may be spoofed)",
-   "family": "win.agent_tesla",
-   "category": "virus",
-   "reference": "",
-   "incident": "20261203-165007-35170eb1"
   },
   {
    "first_seen": "2026-12-03T16:50:07Z",
@@ -536,16 +496,6 @@
   },
   {
    "first_seen": "2026-12-10T06:41:07Z",
-   "type": "email",
-   "value": "reservaciones@tony.mx",
-   "role": "sender address (may be spoofed)",
-   "family": "win.agent_tesla",
-   "category": "virus",
-   "reference": "",
-   "incident": "20261210-064107-684cb4cc"
-  },
-  {
-   "first_seen": "2026-12-10T06:41:07Z",
    "type": "email-subject",
    "value": "Confirmación de pago y aviso de remesa",
    "role": "email subject",
@@ -608,20 +558,20 @@
    "first_seen": "2026-12-12T05:34:25Z",
    "type": "domain",
    "value": "community-advertising.click",
-   "role": "malicious link host",
+   "role": "SCAN PROMAX phishing kit landing host",
    "family": "unknown",
    "category": "phishing",
-   "reference": "",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-meta-monetization-phish-scan-promax-kit",
    "incident": "20261212-053425-a12992b9"
   },
   {
    "first_seen": "2026-12-12T05:34:25Z",
    "type": "email",
    "value": "irulandeiona116@outlook.com",
-   "role": "reply-to address (attacker contact)",
+   "role": "reply-to address and owner of the free Salesforce org",
    "family": "unknown",
    "category": "phishing",
-   "reference": "",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-meta-monetization-phish-scan-promax-kit",
    "incident": "20261212-053425-a12992b9"
   },
   {
@@ -645,23 +595,23 @@
    "incident": "20261212-053425-a12992b9"
   },
   {
-   "first_seen": "2026-12-16T19:54:34Z",
-   "type": "domain",
-   "value": "rebrand.ly",
-   "role": "malicious link host",
+   "first_seen": "2026-12-12T05:34:25Z",
+   "type": "sha256",
+   "value": "7312635bf80e1f166201009c8fc1e28adb8f46718cd47f703522b30a94888290",
+   "role": "SCAN PROMAX phishing kit JavaScript bundle",
    "family": "unknown",
    "category": "phishing",
-   "reference": "",
-   "incident": "20261216-195434-6987108e"
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-meta-monetization-phish-scan-promax-kit",
+   "incident": "20261212-053425-a12992b9"
   },
   {
    "first_seen": "2026-12-16T19:54:34Z",
    "type": "email",
    "value": "malaiphon.ph@ovec.moe.go.th",
-   "role": "sender address (may be spoofed)",
+   "role": "compromised mailbox used to send (owner is a victim)",
    "family": "unknown",
    "category": "phishing",
-   "reference": "",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-meta-monetization-phish-scan-promax-kit",
    "incident": "20261216-195434-6987108e"
   },
   {
@@ -676,13 +626,33 @@
   },
   {
    "first_seen": "2026-12-16T19:54:34Z",
-   "type": "ipv4",
-   "value": "74.125.227.132",
-   "role": "SMTP client / origin IP",
+   "type": "url",
+   "value": "https://rebrand.ly/Мета",
+   "role": "malicious short link (block the full URL, not the shortener)",
    "family": "unknown",
    "category": "phishing",
-   "reference": "",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-meta-monetization-phish-scan-promax-kit",
    "incident": "20261216-195434-6987108e"
+  },
+  {
+   "first_seen": "2026-12-29T16:07:41Z",
+   "type": "email",
+   "value": "shopifysupport.ssd@gmail.com",
+   "role": "Gmail account posing as Shopify support",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-fake-shopify-support-reply-lure",
+   "incident": "20261229-215845-3453edd9"
+  },
+  {
+   "first_seen": "2026-12-30T02:41:17Z",
+   "type": "email",
+   "value": "alaricnathancole@gmail.com",
+   "role": "Gmail account posing as Shopify support",
+   "family": "unknown",
+   "category": "phishing",
+   "reference": "https://github.com/ChrisssLeonnn/threat-research/tree/main/2026-12-fake-shopify-support-reply-lure",
+   "incident": "20261230-024120-6209d8fe"
   }
  ]
 }
