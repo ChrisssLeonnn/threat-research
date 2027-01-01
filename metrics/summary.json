@@ -33,5 +33,44 @@
    "successful_sessions": 8,
    "failed_sessions": 0
   }
+ },
+ "2026-12": {
+  "emails_analyzed": 740,
+  "verdicts": {
+   "COPIA": 1,
+   "LIMPIO": 551,
+   "MALICIOSO": 8,
+   "SOSPECHOSO": 16,
+   "dmarc": 127,
+   "tlsrpt": 37
+  },
+  "threats_blocked": 8,
+  "by_category": {
+   "virus": 4,
+   "phishing": 3,
+   "fraude": 1
+  },
+  "by_family": {
+   "win.agent_tesla": 3,
+   "win.formbook": 1,
+   "unknown": 4
+  },
+  "shared": {
+   "malwarebazaar_samples": 7,
+   "yaraify_submissions": 8,
+   "threatfox_iocs": 1,
+   "triage_submissions": 0
+  },
+  "quarantined": 8,
+  "feed_iocs_total": 65,
+  "dmarc": {
+   "messages_reported": 1494,
+   "aligned": 1471,
+   "not_aligned": 23
+  },
+  "tls_rpt": {
+   "successful_sessions": 152,
+   "failed_sessions": 0
+  }
  }
 }
